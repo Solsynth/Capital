@@ -13,13 +13,13 @@ import {
 import { X } from "@lucide/vue"
 import StarRating from "./StarRating.vue"
 
+interface ReviewFormValue {
+  rating: number
+  comment: string
+}
+
 interface Props {
-  modelValue?: {
-    rating: number
-    title: string
-    content: string
-    isRecommended: boolean | null
-  }
+  modelValue?: ReviewFormValue
   submitting?: boolean
   existingReview?: boolean
   open?: boolean
@@ -32,7 +32,7 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const emit = defineEmits<{
-  "update:modelValue": [value: { rating: number; title: string; content: string; isRecommended: boolean | null }]
+  "update:modelValue": [value: ReviewFormValue]
   "update:open": [value: boolean]
   submit: []
   cancel: []
@@ -42,7 +42,7 @@ const emit = defineEmits<{
 const { t } = useI18n()
 
 const form = computed({
-  get: () => props.modelValue ?? { rating: 0, title: "", content: "", isRecommended: null },
+  get: () => props.modelValue ?? { rating: 0, comment: "" },
   set: (val) => emit("update:modelValue", val),
 })
 
@@ -89,46 +89,13 @@ function setRating(value: number) {
             </div>
           </div>
 
-          <div class="field">
-            <span class="field-label">{{ t("reviews.recommend") }}</span>
-            <div class="verdict-row">
-              <button
-                type="button"
-                class="chip verdict-chip"
-                :class="{ 'is-current': form.isRecommended === true }"
-                :aria-pressed="form.isRecommended === true"
-                @click="emit('update:modelValue', { ...form, isRecommended: true })"
-              >
-                {{ t("yes") }}
-              </button>
-              <button
-                type="button"
-                class="chip verdict-chip"
-                :class="{ 'is-current': form.isRecommended === false }"
-                :aria-pressed="form.isRecommended === false"
-                @click="emit('update:modelValue', { ...form, isRecommended: false })"
-              >
-                {{ t("no") }}
-              </button>
-            </div>
-          </div>
-
-          <label class="field">
-            <span class="field-label">{{ t("reviews.title_label") }}</span>
-            <input
-              v-model="form.title"
-              type="text"
-              :placeholder="t('reviews.title_placeholder')"
-              class="input"
-            >
-          </label>
-
           <label class="field">
             <span class="field-label">{{ t("reviews.content_label") }}</span>
             <textarea
-              v-model="form.content"
+              v-model="form.comment"
               :placeholder="t('reviews.content_placeholder')"
               class="textarea h-28"
+              maxlength="4000"
             />
           </label>
 
@@ -230,19 +197,6 @@ function setRating(value: number) {
 
 .rating-value {
   color: var(--color-faint);
-}
-
-.verdict-row {
-  display: flex;
-  gap: 0.4rem;
-}
-
-.verdict-chip {
-  min-width: 4rem;
-  justify-content: center;
-  padding-block: 0.35rem;
-  font-size: 0.8125rem;
-  cursor: pointer;
 }
 
 .dialog-actions {

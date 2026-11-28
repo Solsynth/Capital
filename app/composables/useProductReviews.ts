@@ -1,42 +1,48 @@
-interface Review {
+export interface ProductReview {
   id: string
   slug: string
-  userId: string
   rating: number
-  title: string | null
-  content: string
-  isRecommended: boolean | null
-  helpfulCount: number
-  reply: string | null
-  replyAt: Date | string | null
-  status: string
-  createdAt: Date | string
-  updatedAt: Date | string
-  user?: {
-    id: string
-    name: string
-    image: string | null
-  }
+  comment: string
+  authorName: string
+  authorNick: string | null
+  authorImage: string | null
+  createdAt: string
+  updatedAt: string
 }
 
-interface ReviewSummary {
+export interface ReviewDistribution {
+  "1": number
+  "2": number
+  "3": number
+  "4": number
+  "5": number
+}
+
+export interface ProductReviewSummary {
   average: number
   count: number
-  fiveStar: number
-  fourStar: number
-  threeStar: number
-  twoStar: number
-  oneStar: number
+  distribution: ReviewDistribution
 }
 
+interface ReviewListResponse {
+  reviews?: ProductReview[]
+  total?: number
+  summary?: ProductReviewSummary
+  available?: boolean
+}
+
+/**
+ * Public review listing proxied from DistributionCenter. Reviews are owned by
+ * the catalog service, so this composable never touches Capital's database.
+ */
 export function useProductReviews(slug: string) {
   const loading = ref(false)
   const error = ref<string | null>(null)
-  const reviews = ref<Review[]>([])
-  const summary = ref<ReviewSummary | null>(null)
+  const reviews = ref<ProductReview[]>([])
+  const summary = ref<ProductReviewSummary | null>(null)
+  const available = ref(true)
   const page = ref(1)
   const totalPages = ref(1)
-  const sort = ref<"newest" | "helpful">("newest")
 
   const limit = 10
 
@@ -45,62 +51,48 @@ export function useProductReviews(slug: string) {
     error.value = null
     try {
       const offset = (page.value - 1) * limit
-      const data: any = await $fetch(`/api/products/${slug}/reviews`, {
-        query: { limit, offset, sort: sort.value },
+      const data = await $fetch<ReviewListResponse>(`/api/products/${slug}/reviews`, {
+        query: { limit, offset },
       })
       reviews.value = data.reviews || []
-      totalPages.value = (data.reviews || []).length === limit ? page.value + 1 : page.value
+      summary.value = data.summary || null
+      available.value = data.available !== false
+      const total = Number(data.total ?? reviews.value.length) || 0
+      totalPages.value = Math.max(1, Math.ceil(total / limit))
     } catch (e: any) {
-      error.value = e.message || "Failed to fetch reviews"
+      error.value = e?.data?.statusMessage || e?.message || "Failed to fetch reviews"
     } finally {
       loading.value = false
     }
   }
 
-  async function fetchSummary() {
-    try {
-      const data: any = await $fetch(`/api/products/${slug}/reviews/summary`)
-      summary.value = data.summary || null
-    } catch {
-      summary.value = null
-    }
-  }
-
-  function setSort(newSort: "newest" | "helpful") {
-    sort.value = newSort
-    page.value = 1
-    fetchReviews()
-  }
-
   function nextPage() {
+    if (page.value >= totalPages.value) return
     page.value++
     fetchReviews()
   }
 
   function prevPage() {
-    if (page.value > 1) {
-      page.value--
-      fetchReviews()
-    }
+    if (page.value <= 1) return
+    page.value--
+    fetchReviews()
   }
 
   async function refresh() {
-    await Promise.all([fetchReviews(), fetchSummary()])
+    await fetchReviews()
   }
 
   return {
     reviews: computed(() => reviews.value),
     summary: computed(() => summary.value),
+    available: computed(() => available.value),
     loading: computed(() => loading.value),
     error: computed(() => error.value),
     page: computed(() => page.value),
     totalPages: computed(() => totalPages.value),
-    sort: computed(() => sort.value),
     fetchReviews,
-    fetchSummary,
-    setSort,
+    refresh,
     nextPage,
     prevPage,
-    refresh,
   }
 }

@@ -4,25 +4,14 @@ import StarRating from "./StarRating.vue"
 interface Props {
   average?: number | string
   count?: number | string
-  distribution?: {
-    fiveStar: number
-    fourStar: number
-    threeStar: number
-    twoStar: number
-    oneStar: number
-  }
+  /** Express returns the distribution keyed by the rating value. */
+  distribution?: Record<string, number | string>
 }
 
 const props = withDefaults(defineProps<Props>(), {
   average: 0,
   count: 0,
-  distribution: () => ({
-    fiveStar: 0,
-    fourStar: 0,
-    threeStar: 0,
-    twoStar: 0,
-    oneStar: 0,
-  }),
+  distribution: () => ({ "1": 0, "2": 0, "3": 0, "4": 0, "5": 0 }),
 })
 
 const { t } = useI18n()
@@ -31,18 +20,11 @@ const averageValue = computed(() => Number(props.average) || 0)
 const countValue = computed(() => Number(props.count) || 0)
 
 const distributionBars = computed(() => {
-  const d = props.distribution
   const total = countValue.value || 1
-  return [
-    { star: 5, count: Number(d.fiveStar) || 0 },
-    { star: 4, count: Number(d.fourStar) || 0 },
-    { star: 3, count: Number(d.threeStar) || 0 },
-    { star: 2, count: Number(d.twoStar) || 0 },
-    { star: 1, count: Number(d.oneStar) || 0 },
-  ].map(bar => ({
-    ...bar,
-    pct: Math.min(100, (bar.count / total) * 100),
-  }))
+  return [5, 4, 3, 2, 1].map((star) => {
+    const count = Number(props.distribution?.[String(star)] ?? 0) || 0
+    return { star, count, pct: Math.min(100, (count / total) * 100) }
+  })
 })
 </script>
 

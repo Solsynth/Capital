@@ -37,10 +37,10 @@ if (!product.value) {
 }
 
 // ==================== Reviews ====================
-const { reviews, summary, loading: reviewsLoading, sort, setSort, page, totalPages, nextPage, prevPage, refresh: refreshReviews } = useProductReviews(slug.value)
-const { myReview, loading: myReviewLoading, submitting, fetchMyReview, submit, update, remove } = useProductReviewSubmission(slug.value)
+const { reviews, summary, available: reviewsAvailable, loading: reviewsLoading, page, totalPages, nextPage, prevPage, refresh: refreshReviews } = useProductReviews(slug.value)
+const { myReview, loading: myReviewLoading, submitting, signedIn, fetchMyReview, submit, remove } = useProductReviewSubmission(slug.value)
 const reviewFormOpen = ref(false)
-const reviewForm = ref({ rating: 0, title: "", content: "", isRecommended: null as boolean | null })
+const reviewForm = ref({ rating: 0, comment: "" })
 
 onMounted(async () => {
   await Promise.all([fetchMyReview(), refreshReviews()])
@@ -49,11 +49,7 @@ onMounted(async () => {
 async function handleSubmitReview() {
   if (reviewForm.value.rating === 0) return
   try {
-    if (myReview.value) {
-      await update(reviewForm.value)
-    } else {
-      await submit(reviewForm.value)
-    }
+    await submit(reviewForm.value)
     reviewFormOpen.value = false
     await refreshReviews()
   } catch {
@@ -71,21 +67,14 @@ async function handleDeleteReview() {
   }
 }
 
-async function handleHelpful(id: string) {
-  await $fetch(`/api/products/${slug}/reviews/${id}/helpful`, { method: "POST" })
-  await refreshReviews()
-}
-
 function openReviewForm() {
   if (myReview.value) {
     reviewForm.value = {
       rating: myReview.value.rating,
-      title: myReview.value.title || "",
-      content: myReview.value.content || "",
-      isRecommended: myReview.value.isRecommended,
+      comment: myReview.value.comment || "",
     }
   } else {
-    reviewForm.value = { rating: 0, title: "", content: "", isRecommended: null }
+    reviewForm.value = { rating: 0, comment: "" }
   }
   reviewFormOpen.value = true
 }
@@ -325,7 +314,7 @@ useSchemaOrg([
 
     <ProductDownloadsCta :slug="slug" :product-title="product?.title" />
 
-    <section class="reviews">
+    <section v-if="reviewsAvailable" class="reviews">
       <div class="shell">
         <div class="reviews-head">
           <h2 class="reviews-title">
@@ -340,8 +329,15 @@ useSchemaOrg([
             @delete="handleDeleteReview"
           >
             <template #trigger>
+              <NuxtLink
+                v-if="!signedIn"
+                :to="localePath('/auth/login')"
+                class="btn btn-sm"
+              >
+                {{ t('reviews.loginRequired') }}
+              </NuxtLink>
               <button
-                v-if="!myReview && !myReviewLoading"
+                v-else-if="!myReview && !myReviewLoading"
                 type="button"
                 class="btn btn-sm"
                 @click="openReviewForm"
@@ -364,24 +360,15 @@ useSchemaOrg([
           v-if="summary"
           :average="summary.average"
           :count="summary.count"
-          :distribution="{
-            fiveStar: summary.fiveStar,
-            fourStar: summary.fourStar,
-            threeStar: summary.threeStar,
-            twoStar: summary.twoStar,
-            oneStar: summary.oneStar,
-          }"
+          :distribution="summary.distribution"
           class="reviews-summary"
         />
 
         <ReviewList
           :reviews="reviews"
-          :sort="sort"
           :loading="reviewsLoading"
           :page="page"
           :total-pages="totalPages"
-          @update:sort="setSort"
-          @helpful="handleHelpful"
           @next-page="nextPage"
           @prev-page="prevPage"
         />

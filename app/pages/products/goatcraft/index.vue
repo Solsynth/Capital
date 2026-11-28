@@ -16,16 +16,9 @@ import {
   Pickaxe,
   Play,
   Shield,
-  Star,
   Users,
   Wallet,
 } from "@lucide/vue";
-import StarRating from "~/components/StarRating.vue";
-import ReviewSummary from "~/components/ReviewSummary.vue";
-import ReviewForm from "~/components/ReviewForm.vue";
-import ReviewList from "~/components/ReviewList.vue";
-import { useProductReviews } from "~/composables/useProductReviews";
-import { useProductReviewSubmission } from "~/composables/useProductReviewSubmission";
 
 const { t, locale } = useI18n();
 
@@ -353,43 +346,11 @@ const joinSteps = [
   },
 ] as const;
 
-const {
-  reviews,
-  summary,
-  loading: reviewsLoading,
-  sort,
-  setSort,
-  page,
-  totalPages,
-  nextPage,
-  prevPage,
-  refresh: refreshReviews,
-} = useProductReviews(PRODUCT_SLUG);
-
-const {
-  myReview,
-  loading: myReviewLoading,
-  submitting,
-  fetchMyReview,
-  submit,
-  update,
-  remove,
-} = useProductReviewSubmission(PRODUCT_SLUG);
-
-const reviewFormOpen = ref(false);
-const reviewForm = ref({
-  rating: 0,
-  title: "",
-  content: "",
-  isRecommended: null as boolean | null,
-});
-
 onMounted(() => {
   window.addEventListener("keydown", onCarouselKey);
   statsPollTimer = setInterval(() => {
     void refreshStats();
   }, STATS_POLL_MS);
-  void Promise.all([fetchMyReview(), refreshReviews()]);
 });
 
 onUnmounted(() => {
@@ -417,58 +378,6 @@ async function copyAddress(address: string) {
     // clipboard may be unavailable
   }
 }
-
-function openReviewForm() {
-  if (myReview.value) {
-    reviewForm.value = {
-      rating: myReview.value.rating,
-      title: myReview.value.title || "",
-      content: myReview.value.content || "",
-      isRecommended: myReview.value.isRecommended,
-    };
-  } else {
-    reviewForm.value = {
-      rating: 0,
-      title: "",
-      content: "",
-      isRecommended: null,
-    };
-  }
-  reviewFormOpen.value = true;
-}
-
-async function handleSubmitReview() {
-  if (reviewForm.value.rating === 0) return;
-  try {
-    if (myReview.value) {
-      await update(reviewForm.value);
-    } else {
-      await submit(reviewForm.value);
-    }
-    reviewFormOpen.value = false;
-    await refreshReviews();
-  } catch {
-    // error handled by composable
-  }
-}
-
-async function handleDeleteReview() {
-  try {
-    await remove();
-    reviewFormOpen.value = false;
-    await refreshReviews();
-  } catch {
-    // error handled by composable
-  }
-}
-
-async function handleHelpful(id: string) {
-  await $fetch(`/api/products/${PRODUCT_SLUG}/reviews/${id}/helpful`, {
-    method: "POST",
-  });
-  await refreshReviews();
-}
-
 
 definePageMeta({
   title: "GoatCraft",
@@ -1114,92 +1023,6 @@ defineOgImage("UniOgImage", {
       </div>
     </section>
 
-
-    <!-- Reviews -->
-    <section class="reviews">
-      <div class="shell">
-        <div class="reviews-head">
-          <div>
-            <h2 class="band-title">
-              {{ t("reviews.title") }}
-            </h2>
-            <p class="band-lede">
-              {{ t("reviews.shareExperience") }}
-            </p>
-          </div>
-
-          <ReviewForm
-            v-model="reviewForm"
-            v-model:open="reviewFormOpen"
-            :submitting="submitting"
-            :existing-review="!!myReview"
-            @submit="handleSubmitReview"
-            @delete="handleDeleteReview"
-          >
-            <template #trigger>
-              <button
-                v-if="!myReview && !myReviewLoading"
-                type="button"
-                class="btn btn-sm gap-2"
-                @click="openReviewForm"
-              >
-                <Star class="action-icon" aria-hidden="true" />
-                {{ t("reviews.writeReview") }}
-              </button>
-              <button
-                v-else-if="!myReviewLoading"
-                type="button"
-                class="btn btn-sm btn-ghost gap-2"
-                @click="openReviewForm"
-              >
-                <Star class="action-icon" aria-hidden="true" />
-                {{ t("reviews.editReview") }}
-              </button>
-            </template>
-          </ReviewForm>
-        </div>
-
-        <ReviewSummary
-          v-if="summary"
-          :average="summary.average"
-          :count="summary.count"
-          :distribution="{
-            fiveStar: summary.fiveStar,
-            fourStar: summary.fourStar,
-            threeStar: summary.threeStar,
-            twoStar: summary.twoStar,
-            oneStar: summary.oneStar,
-          }"
-          class="reviews-summary"
-        />
-        <div
-          v-else-if="reviewsLoading || myReviewLoading"
-          class="reviews-summary"
-        >
-          <span class="skeleton summary-skeleton" />
-        </div>
-
-        <div v-if="myReview && !myReviewLoading" class="my-review">
-          <span class="field-label">{{ t("reviews.editReview") }}</span>
-          <span class="my-review-score">
-            <StarRating :model-value="myReview.rating" size="xs" readonly />
-            <span class="mono">{{ myReview.rating }}/5</span>
-          </span>
-        </div>
-
-        <ReviewList
-          :reviews="reviews"
-          :sort="sort"
-          :loading="reviewsLoading"
-          :page="page"
-          :total-pages="totalPages"
-          @update:sort="setSort"
-          @helpful="handleHelpful"
-          @next-page="nextPage"
-          @prev-page="prevPage"
-        />
-      </div>
-    </section>
 
     <!-- Help -->
     <section class="shell help">
@@ -1961,39 +1784,6 @@ defineOgImage("UniOgImage", {
   text-align: center;
   font-size: 0.875rem;
   color: var(--color-faint);
-}
-
-.reviews {
-  padding-block: 3.5rem;
-  border-top: 1px solid var(--color-line-soft);
-}
-
-.reviews-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
-}
-
-.reviews-summary {
-  margin-bottom: 1.5rem;
-}
-
-.summary-skeleton {
-  height: 4.5rem;
-  max-width: 30rem;
-}
-
-.my-review {
-  margin-bottom: 1.25rem;
-}
-
-.my-review-score {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
 }
 
 .help {

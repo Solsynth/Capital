@@ -48,14 +48,14 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const { t } = useI18n()
+const localePath = useLocalePath()
 
 // ==================== Reviews ====================
 const {
   reviews: reviewItems,
   summary,
+  available: reviewsAvailable,
   loading: reviewsLoading,
-  sort,
-  setSort,
   page,
   totalPages,
   nextPage,
@@ -67,14 +67,14 @@ const {
   myReview,
   loading: myReviewLoading,
   submitting,
+  signedIn,
   fetchMyReview,
   submit,
-  update,
   remove,
 } = useProductReviewSubmission(props.slug)
 
 const reviewFormOpen = ref(false)
-const reviewForm = ref({ rating: 0, title: '', content: '', isRecommended: null as boolean | null })
+const reviewForm = ref({ rating: 0, comment: '' })
 
 onMounted(async () => {
   if (!props.reviews) return
@@ -83,21 +83,15 @@ onMounted(async () => {
 
 function openReviewForm() {
   reviewForm.value = myReview.value
-    ? {
-        rating: myReview.value.rating,
-        title: myReview.value.title || '',
-        content: myReview.value.content || '',
-        isRecommended: myReview.value.isRecommended,
-      }
-    : { rating: 0, title: '', content: '', isRecommended: null }
+    ? { rating: myReview.value.rating, comment: myReview.value.comment || '' }
+    : { rating: 0, comment: '' }
   reviewFormOpen.value = true
 }
 
 async function handleSubmitReview() {
   if (reviewForm.value.rating === 0) return
   try {
-    if (myReview.value) await update(reviewForm.value)
-    else await submit(reviewForm.value)
+    await submit(reviewForm.value)
     reviewFormOpen.value = false
     await refreshReviews()
   } catch {
@@ -113,11 +107,6 @@ async function handleDeleteReview() {
   } catch {
     // the composable records the error
   }
-}
-
-async function handleHelpful(id: string) {
-  await $fetch(`/api/products/${props.slug}/reviews/${id}/helpful`, { method: 'POST' })
-  await refreshReviews()
 }
 </script>
 
@@ -276,7 +265,7 @@ async function handleHelpful(id: string) {
 
     <ProductDownloadsCta :slug="slug" :product-title="title" />
 
-    <section v-if="reviews" class="band reviews">
+    <section v-if="reviews && reviewsAvailable" class="band reviews">
       <div class="shell">
         <div class="reviews-head">
           <h2 class="band-title">
@@ -291,8 +280,15 @@ async function handleHelpful(id: string) {
             @delete="handleDeleteReview"
           >
             <template #trigger>
+              <NuxtLink
+                v-if="!signedIn"
+                :to="localePath('/auth/login')"
+                class="btn btn-sm"
+              >
+                {{ t('reviews.loginRequired') }}
+              </NuxtLink>
               <button
-                v-if="!myReview && !myReviewLoading"
+                v-else-if="!myReview && !myReviewLoading"
                 type="button"
                 class="btn btn-sm"
                 @click="openReviewForm"
@@ -315,24 +311,15 @@ async function handleHelpful(id: string) {
           v-if="summary"
           :average="summary.average"
           :count="summary.count"
-          :distribution="{
-            fiveStar: summary.fiveStar,
-            fourStar: summary.fourStar,
-            threeStar: summary.threeStar,
-            twoStar: summary.twoStar,
-            oneStar: summary.oneStar,
-          }"
+          :distribution="summary.distribution"
           class="reviews-summary"
         />
 
         <ReviewList
           :reviews="reviewItems"
-          :sort="sort"
           :loading="reviewsLoading"
           :page="page"
           :total-pages="totalPages"
-          @update:sort="setSort"
-          @helpful="handleHelpful"
           @next-page="nextPage"
           @prev-page="prevPage"
         />

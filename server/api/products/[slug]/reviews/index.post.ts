@@ -1,6 +1,9 @@
-import { createReview, getMyReview } from "#server/utils/products"
 import { auth } from "#server/utils/auth"
-import { nanoid } from "nanoid"
+import { findDistributionProductId, saveDistributionReview } from "#server/utils/distribution"
+import { getSolarToken } from "#server/utils/sn"
+import { mapReview } from "#server/utils/reviews"
+
+const MAX_COMMENT_LENGTH = 4000
 
 export default defineEventHandler(async (event) => {
   const session = await auth.api.getSession({ headers: event.headers })
@@ -13,28 +16,35 @@ export default defineEventHandler(async (event) => {
     throw createError({ statusCode: 400, statusMessage: "Missing slug parameter" })
   }
 
-  const body = await readBody(event)
-  const { rating, title, content, isRecommended } = body
+  const productId = await findDistributionProductId(event, slug)
+  if (!productId) {
+    throw createError({
+      statusCode: 503,
+      statusMessage: `DistributionCenter product ID is not configured for ${slug}`,
+    })
+  }
 
-  // Validate rating
-  if (!rating || typeof rating !== "number" || rating < 1 || rating > 5) {
+  const body = await readBody(event)
+  const rating = Number(body?.rating)
+  if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
     throw createError({ statusCode: 400, statusMessage: "Rating must be an integer between 1 and 5" })
   }
 
-  // Check if user already has a review
-  const existing = await getMyReview(slug, session.user.id)
-  if (existing) {
-    throw createError({ statusCode: 409, statusMessage: "You have already reviewed this product" })
+  // `comment` is the DistributionCenter field; accept `content` from older
+  // clients so a stale tab can still edit its review.
+  const comment = String(body?.comment ?? body?.content ?? "").trim()
+  if (comment.length > MAX_COMMENT_LENGTH) {
+    throw createError({
+      statusCode: 400,
+      statusMessage: `Comment must be at most ${MAX_COMMENT_LENGTH} characters`,
+    })
   }
 
-  const review = await createReview(nanoid(), {
-    slug,
-    userId: session.user.id,
-    rating,
-    title: title || undefined,
-    content: content || undefined,
-    isRecommended: isRecommended ?? undefined,
-  })
+  const accessToken = await getSolarToken(session.user.id)
+  if (!accessToken) {
+    throw createError({ statusCode: 401, statusMessage: "Solar Network account is not linked" })
+  }
 
-  return { review }
+  const review = await saveDistributionReview(productId, accessToken, { rating, comment })
+  return { review: mapReview(slug, review) }
 })

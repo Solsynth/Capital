@@ -8,7 +8,6 @@ import {
   GitPullRequest,
   FileCheck,
   Trophy,
-  MessageSquare,
 } from "@lucide/vue";
 
 const { t } = useI18n();
@@ -75,16 +74,6 @@ const navSections = computed<NavSection[]>(() => [
         icon: FileText,
         label: t("admin.nav.allSubmissions"),
         to: "/admin/contests/submissions",
-      },
-    ],
-  },
-  {
-    title: t("reviews.title"),
-    items: [
-      {
-        icon: MessageSquare,
-        label: t("reviews.title"),
-        to: "/admin/reviews",
       },
     ],
   },

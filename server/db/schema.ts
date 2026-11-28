@@ -328,34 +328,6 @@ export const contestVote = pgTable("contest_votes", {
   unique("contest_vote_submission_user_unique").on(table.submissionId, table.userId),
 ]);
 
-// ==================== Product Review Table ====================
-export const productReview = pgTable("product_reviews", {
-  id: text("id").primaryKey(),
-  slug: text("slug").notNull(),
-  userId: text("user_id")
-    .notNull()
-    .references(() => user.id, { onDelete: "cascade" }),
-  rating: integer("rating").notNull(),
-  title: text("title"),
-  content: text("content").notNull().default(""),
-  isRecommended: boolean("is_recommended"),
-  helpfulCount: integer("helpful_count").notNull().default(0),
-  status: text("status").notNull().default("published"),
-  reply: text("reply"),
-  replyBy: text("reply_by").references(() => user.id, { onDelete: "set null" }),
-  replyAt: timestamp("reply_at"),
-  createdAt: timestamp("created_at").defaultNow().notNull(),
-  updatedAt: timestamp("updated_at")
-    .defaultNow()
-    .$onUpdate(() => new Date())
-    .notNull(),
-}, (table) => [
-  index("review_slug_idx").on(table.slug),
-  index("review_user_id_idx").on(table.userId),
-  index("review_status_idx").on(table.status),
-  unique("review_slug_user_unique").on(table.slug, table.userId),
-]);
-
 // ==================== Relations ====================
 
 export const contribClaSignatureRelations = relations(contribClaSignature, ({ one }) => ({
@@ -398,15 +370,6 @@ export const userRelations = relations(user, ({ many }) => ({
   contribClaSignatures: many(contribClaSignature),
   contestSubmissions: many(contestSubmission),
   contestVotes: many(contestVote),
-  reviews: many(productReview),
-}));
-
-
-export const productReviewRelations = relations(productReview, ({ one }) => ({
-  user: one(user, {
-    fields: [productReview.userId],
-    references: [user.id],
-  }),
 }));
 
 export const icpIdentityRelations = relations(icpIdentity, ({ one, many }) => ({
