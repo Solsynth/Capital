@@ -43,7 +43,7 @@ const { data: products } = await useAsyncData(`products-home-${lang.value}`, asy
     .where('path', 'LIKE', `/products/${lang.value}/%`)
     .all()
 
-  return allProducts.map(p => ({
+  return sortProducts(allProducts.map(p => ({
     id: p.path.replace(`/products/${lang.value}/`, ''),
     title: p.title || '',
     description: p.description || '',
@@ -57,7 +57,7 @@ const { data: products } = await useAsyncData(`products-home-${lang.value}`, asy
     color: p.color,
     version: p.version,
     releasedDate: p.releasedDate,
-  }))
+  })))
 })
 </script>
 

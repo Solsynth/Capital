@@ -1,6 +1,6 @@
 {
   "title": "GroovyBox",
-  "description": "A local-first Flutter music player for OpenSubsonic, Jellyfin, Apple Music, and imported audio — with offline caching, synced lyrics, and dynamic color.",
+  "description": "A local-first Flutter music player for OpenSubsonic, Jellyfin, Apple Music, NetEase Cloud Music, and local audio — with offline caching, synced lyrics, and dynamic color.",
   "icon": "/images/groovy-box/icon.png",
   "background": "/images/groovy-box/main-visual.webp",
   "repo": "https://src.solsynth.dev/Solsynth/GroovyBox",

@@ -234,7 +234,7 @@
   "events.tags": "标签",
   "events.all": "全部活动",
   "events.clearFilter": "清除筛选",
-  "solarNetwork.tagline": "一个宁静的社交网络，让表达自我、结识他人变得简单。",
+  "solarNetwork.tagline": "一个宁静的跨平台社交网络，为你提供自由表达与交流的空间。",
   "solarNetwork.getStarted": "立即体验",
   "solarNetwork.docs": "文档",
   "solarNetwork.download.btn": "下载",
@@ -242,62 +242,60 @@
   "solarNetwork.download.release.viewOnGithub": "在 GitHub 查看源代码",
   "solarNetwork.about.badge": "关于",
   "solarNetwork.about.title": "关于 Solar Network",
-  "solarNetwork.about.desc": "Solian（又名 Solar Network）是一个社交平台，旨在帮助你自由表达自我并与他人建立联系。我们并不打算取代任何主流平台——只是为你提供另一个宁静和谐的社区选择。",
+  "solarNetwork.about.desc": "Solian（又名 Solar Network）是一个跨平台社交网络，旨在为你提供自由表达与交流的宁静空间。支持 iOS、macOS、Android、Windows、Linux 与 Web，将可定制的主页仪表盘、实时通讯、兴趣社区与富文本创作体验融为一体。",
   "solarNetwork.features.badge": "功能",
   "solarNetwork.features.title": "功能",
-  "solarNetwork.features.desc": "从日常社交到兴趣社区，一应俱全。",
-  "solarNetwork.features.timeline.title": "时间线",
-  "solarNetwork.features.timeline.desc": "按时间、热度或推荐浏览动态。关注感兴趣的人，实时获取他们的更新。",
+  "solarNetwork.features.desc": "从可定制主页仪表盘、端到端加密通讯到兴趣社区，融于一体。",
+  "solarNetwork.features.timeline.title": "时间线与多元内容",
+  "solarNetwork.features.timeline.desc": "按时间顺序浏览动态，支持短帖、长文、博客与帖子链（线程），内置基于 Markdown 扩展语法的富文本编辑器。",
   "solarNetwork.features.reactions.title": "互动反应",
   "solarNetwork.features.reactions.desc": "不止点赞。表达你的情绪，评论也可以反应。",
-  "solarNetwork.features.posts.title": "帖子、文章与瞬间",
-  "solarNetwork.features.posts.desc": "短动态、长文章、瞬间故事。Markdown、图片、视频与嵌入内容。",
-  "solarNetwork.features.chat.title": "即时通讯",
-  "solarNetwork.features.chat.desc": "实时聊天，一对一或群组。文字、图片、语音、文件与贴纸。",
-  "solarNetwork.features.realms.title": "领域",
-  "solarNetwork.features.realms.desc": "按共同兴趣组织的社区。每个领域有自己的时间线、规则与管理员。",
-  "solarNetwork.features.oauth.title": "OAuth 集成",
-  "solarNetwork.features.oauth.desc": "第三方登录（OAuth 2.0），无需多记一套密码。",
-  "solarNetwork.features.checkin.title": "签到",
-  "solarNetwork.features.checkin.desc": "分享位置与状态，记录生活轨迹，发现附近的人与事。",
+  "solarNetwork.features.posts.title": "帖子、文章与帖子链",
+  "solarNetwork.features.posts.desc": "短帖、长文、博客与帖子链（线程），支持 Markdown 扩展语法、图片、视频与嵌入内容。",
+  "solarNetwork.features.chat.title": "即时通讯与端到端加密",
+  "solarNetwork.features.chat.desc": "支持单聊与群聊、语音消息、表情回应、已读回执、LiveKit / WebRTC 音视频通话、基于 OpenMLS 的端到端加密，以及 L4 中继路由。",
+  "solarNetwork.features.realms.title": "领域与工作区",
+  "solarNetwork.features.realms.desc": "加入基于共同兴趣的社区（领域 / Realms），并在共享工作区中协作。",
+  "solarNetwork.features.oauth.title": "通行密钥与 OAuth",
+  "solarNetwork.features.oauth.desc": "支持 WebAuthn 通行密钥（Passkeys）免密登录与 OAuth 第三方认证。",
+  "solarNetwork.features.checkin.title": "签到与待办",
+  "solarNetwork.features.checkin.desc": "分享位置与当前状态，管理个人任务与重要纪念日。",
   "solarNetwork.features.countdown.title": "倒计时",
   "solarNetwork.features.countdown.desc": "为生日、纪念日与节日设置倒计时，并设定提醒。",
   "solarNetwork.features.polls.title": "投票",
   "solarNetwork.features.polls.desc": "单选、多选或排序投票，支持截止日期与配图。",
-  "solarNetwork.features.rss.title": "RSS 阅读器",
-  "solarNetwork.features.rss.desc": "订阅博客、新闻与创作者动态，分类整理，统一阅读。",
-  "solarNetwork.features.wallet.title": "钱包",
-  "solarNetwork.features.wallet.desc": "参与社区活动赚取积分，兑换功能、虚拟礼物或打赏创作者。",
+  "solarNetwork.features.wallet.title": "钱包与工单",
+  "solarNetwork.features.wallet.desc": "内置积分钱包（兑换、订单与账单）以及客服工单追踪。",
   "solarNetwork.features.stickers.title": "贴纸",
   "solarNetwork.features.stickers.desc": "海量贴纸与精选包，也可以制作自己的。",
   "solarNetwork.features.editor.title": "富文本编辑器",
-  "solarNetwork.features.editor.desc": "Markdown 编辑器，支持扩展语法、实时预览、代码高亮与数学公式。",
-  "solarNetwork.features.files.title": "文件管理",
-  "solarNetwork.features.files.desc": "上传、整理并分享任意类型的文件，支持共享文件夹与权限。",
+  "solarNetwork.features.editor.desc": "基于 Markdown 扩展语法的富文本编辑器，支持实时预览、代码高亮与数学公式。",
+  "solarNetwork.features.files.title": "云盘与文件管理",
+  "solarNetwork.features.files.desc": "内置云盘，支持上传、整理与分享各类图片、文档与音视频文件。",
   "solarNetwork.features.social.title": "社交功能",
-  "solarNetwork.features.social.desc": "好友列表、关注请求与黑名单。谁能看到你的内容，你说了算。",
+  "solarNetwork.features.social.desc": "管理好友、屏蔽与静音列表、自定义贴纸与个人主页面板。",
   "solarNetwork.features.collections.title": "帖子合集",
   "solarNetwork.features.collections.desc": "把帖子整理成主题合集与阅读清单，并与粉丝分享。",
-  "solarNetwork.features.fediverse.title": "联邦网络",
-  "solarNetwork.features.fediverse.desc": "通过 ActivityPub 连接去中心化网络，与 Mastodon、Pixelfed、Misskey 等平台的用户交流。",
+  "solarNetwork.features.fediverse.title": "联邦宇宙（测试版）",
+  "solarNetwork.features.fediverse.desc": "实验性支持 ActivityPub，与其他联邦实例互动。",
   "solarNetwork.features.achievements.title": "成就与进度",
-  "solarNetwork.features.achievements.desc": "首次发帖、连续签到、社区贡献等徽章，查看进度，与好友比较。",
+  "solarNetwork.features.achievements.desc": "记录你的成就与进度（Progressions）里程碑。",
   "solarNetwork.features.gallery.title": "相册",
   "solarNetwork.features.gallery.desc": "带说明与位置的相册，支持高分辨率与 EXIF 信息。",
   "solarNetwork.features.subscription.title": "订阅",
   "solarNetwork.features.subscription.desc": "关注创作者，在其发帖、直播或更新时收到通知。",
   "solarNetwork.features.more.title": "更多功能",
-  "solarNetwork.features.more.desc": "根据社区反馈持续更新。加入抢先体验，率先试用新功能。",
-  "solarNetwork.features.dashboard.title": "仪表盘",
-  "solarNetwork.features.dashboard.desc": "互动数据、计划发布、通知与快捷设置，一屏掌握。",
+  "solarNetwork.features.more.desc": "滚动更新，根据社区反馈持续带来新功能。",
+  "solarNetwork.features.dashboard.title": "模块化主页仪表盘",
+  "solarNetwork.features.dashboard.desc": "自由定制你的仪表盘，包含实时时钟与节日倒计时、天气预报、今日签影、每日诗词、在线好友、最近聊天、最新通知与精选动态。",
   "solarNetwork.features.events.title": "活动",
-  "solarNetwork.features.events.desc": "与社区一起策划活动：邀请、报名、提醒与更新。",
-  "solarNetwork.features.eventCalendar.title": "活动日历",
-  "solarNetwork.features.eventCalendar.desc": "日、周、月视图，提醒与外部日历同步。",
+  "solarNetwork.features.events.desc": "与社区一起策划活动，在活动日历中共同规划日程。",
+  "solarNetwork.features.eventCalendar.title": "共享活动日历",
+  "solarNetwork.features.eventCalendar.desc": "在活动日历中与社区共同规划日程，管理个人任务与重要纪念日。",
   "solarNetwork.features.presences.title": "在线状态",
   "solarNetwork.features.presences.desc": "展示正在听的音乐、玩的游戏或手头的事，支持 Spotify、Steam 等。",
-  "solarNetwork.features.developerHub.title": "开发者中心",
-  "solarNetwork.features.developerHub.desc": "API 文档、SDK、OAuth 应用注册、集成管理与用量分析。",
+  "solarNetwork.features.developerHub.title": "开发者中心与插件",
+  "solarNetwork.features.developerHub.desc": "API 文档、SDK、OAuth 应用注册、社区插件扩展与用量分析。",
   "solarNetwork.aboutCard.peaceful.title": "宁静和谐",
   "solarNetwork.aboutCard.peaceful.desc": "远离喧嚣的社交空间，安静地与志同道合的人分享生活，不必担心噪音与信息过载。",
   "solarNetwork.aboutCard.developer.title": "开发者友好",
@@ -1038,14 +1036,14 @@
     }
   },
   "maidKit": {
-    "tagline": "跨平台 SSH 服务器管理器 — 非侵入式地照看好你的每一台服务器。",
+    "tagline": "一款安静、跨平台的 SSH 服务器管理与运维工作区 — 非侵入式地照看好你的每一台服务器。",
     "openSource": "AGPL-3.0",
-    "badgeSsh": "纯 SSH",
-    "badgeCrossPlatform": "桌面与移动端",
+    "badgeSsh": "100% 基于 SSH",
+    "badgeCrossPlatform": "桌面、移动与 Web",
     "about": {
       "badge": "关于",
       "title": "不留脚印的服务器养护",
-      "desc": "MaidKit 是小羊在给服务器当「女仆」（维护服务器）时用的工具合集。全部操作走 SSH — 不在主机上安装代理，也不额外扩大攻击面。基于 Flutter，可在桌面与移动端运行，秉承与 Island 桌面应用相同的简洁、实用理念。"
+      "desc": "MaidKit 是小羊在给服务器当「女仆」（日常运维）时打造的工具合集。日常管理 100% 基于 SSH 且完全非侵入 — 无需在主机上安装任何额外软件。需要集群指标、告警与推送通知时，可选的 MaidCafe Cloud 层提供轻量、仅主动外连的守护进程，无需开放入站端口。基于 Flutter，现已支持 macOS、Windows、Linux、iOS、Android 与 Web。"
     },
     "aboutCard": {
       "ssh": {
@@ -1054,32 +1052,32 @@
       },
       "crossPlatform": {
         "title": "随处可用",
-        "desc": "Flutter 覆盖桌面与移动端，无论你在哪里都能看负载、开终端，或批量执行脚本片段。"
+        "desc": "覆盖桌面、移动端与 Web（浏览器端经 WebSocket/HTTP 连接 MaidCafe 守护进程），随时随地看负载、开终端或运行脚本。"
       },
       "vault": {
         "title": "加密凭证库",
-        "desc": "AES-GCM 256 位凭证存储，配合 PBKDF2 密钥派生、生物识别解锁与加密备份归档。"
+        "desc": "AES-GCM 256 位凭证存储，配合 PBKDF2 密钥派生、生物识别解锁、.mkb 加密备份与可选的 Solar Network 云同步。"
       }
     },
     "features": {
       "badge": "功能",
       "title": "运维该有的都在这",
-      "desc": "从实时指标与完整终端，到容器、部署项目与可复用脚本 — 一个安静好用的工作台。",
+      "desc": "从实时指标、MaidTerm 终端与 tmux 控制模式，到容器、部署项目与可复用脚本 — 一个安静好用的工作台。",
       "dashboard": {
         "title": "服务器仪表盘",
-        "desc": "服务器卡片网格，实时展示状态、负载、内存与运行时间，健康一目了然。"
+        "desc": "实时展示服务器状态、网络/SSH 延迟、负载、内存、运行时间与 MaidCafe 健康评分；支持分组、标签与固定运行时。"
       },
       "activity": {
         "title": "活动监控",
-        "desc": "CPU、内存、网络与磁盘的实时性能图表，盯紧你正在看的机器。"
+        "desc": "CPU、内存、网络与磁盘的实时性能图表，搭配守护进程历史数据，盯紧你正在看的机器。"
       },
       "terminal": {
-        "title": "完整 SSH 终端",
-        "desc": "分屏、拖拽标签页与命令面板 — 可选 Ghostty 或 xterm 渲染器。"
+        "title": "MaidTerm 与 tmux 控制模式",
+        "desc": "浏览器风格标签页、自由分屏、命令面板、OSC 52 剪贴板同步与自动挂载 tmux 会话 — 原生端由 MaidTerm（libghostty-vt）驱动，Web 端使用 xterm3。"
       },
       "files": {
         "title": "SFTP 文件管理",
-        "desc": "双窗格浏览器，支持拖拽传输与内置编辑器，快速改配置。"
+        "desc": "双窗格 SFTP 浏览器，支持文件夹递归拖拽上传、语法高亮内置编辑器，以及 Web 端通过 MaidCafe 文件 API 访问。"
       },
       "services": {
         "title": "服务",
@@ -1098,12 +1096,12 @@
         "desc": "编辑 crontab、管理软件包（apt、dnf 等），以及 UFW、firewalld、nftables 或 iptables。"
       },
       "tunnels": {
-        "title": "隧道、代理与跳板机",
-        "desc": "本地与远程端口转发，支持保存预设；还可经 HTTP CONNECT 或 SOCKS5 代理访问主机，或通过另一台已管理服务器跳转。"
+        "title": "连接、隧道与串口",
+        "desc": "支持 SSH、本地/远程串口（Serial）与纯 MaidCafe 路由；支持跳板机、单服务器 HTTP CONNECT / SOCKS5 代理及端口转发预设。"
       },
       "containers": {
-        "title": "容器",
-        "desc": "Docker 与 Podman 生命周期管理、Compose 项目分组、镜像管理与运行时安装辅助。"
+        "title": "容器与托管 Compose 栈",
+        "desc": "Docker 与 Podman 生命周期管理、镜像更新检查，以及交由 MaidCafe 守护进程托管的 Compose 栈一键更新与流式输出。"
       },
       "projects": {
         "title": "部署项目",
@@ -1115,7 +1113,7 @@
       },
       "security": {
         "title": "凭证安全",
-        "desc": "AES-GCM 凭证库、31 万次迭代 PBKDF2、生物识别解锁与加密 .mkb 备份。"
+        "desc": "AES-GCM 256 位凭证库、31 万次迭代 PBKDF2、生物识别解锁、.mkb 加密备份与可选的 Solar Network 加密云同步。"
       },
       "databases": {
         "title": "数据库",
@@ -1123,15 +1121,15 @@
       },
       "tailscale": {
         "title": "Tailscale",
-        "desc": "通过内置节点接入你的 tailnet — 无需安装 Tailscale 应用。"
+        "desc": "在 macOS 与 Linux 上通过内置节点接入你的 tailnet — 无需安装 Tailscale 应用。"
       },
       "maidcafe": {
-        "title": "MaidCafe Cloud",
-        "desc": "可选的集群层：仅出站的小型守护进程实时推送指标，在本地评估告警阈值，并提供审计日志与 CI/CD API 凭证。"
+        "title": "MaidCafe 与 MaidFlow",
+        "desc": "可选的仅主动外连 Go 守护进程（或 SSH stdio 模式），支持本地健康评分、SSE 指标流、定时任务、容器日志告警、完整审计日志及 MaidFlow CI/CD 集成。"
       },
       "agent": {
-        "title": "AI 代理",
-        "desc": "与可通过工具操作服务器的 AI 代理对话。自带 AI 服务商；提议的操作需先经你审批才会执行。"
+        "title": "AI Agent",
+        "desc": "与可执行服务器工具的 AI 助手对话（自带服务商或使用 Solar Network AI），支持 {'@'} 提及、文件/日志附件、可复用技能与执行前审批。"
       },
       "github": {
         "title": "GitHub",
@@ -1139,11 +1137,11 @@
       },
       "mcp": {
         "title": "本地 MCP 服务器",
-        "desc": "通过 Model Context Protocol 将 MaidKit 的 SSH 服务器、脚本片段与技能开放给本机其他代理。"
+        "desc": "通过 Model Context Protocol 将 MaidKit 的 SSH 服务器、脚本片段与技能开放给 Claude Desktop 或本机其他代理。"
       },
       "settings": {
-        "title": "设置",
-        "desc": "主题与强调色、终端渲染器与配色、启动时自动连接，以及共享屏幕时隐藏服务器地址。"
+        "title": "克制的个性化与更新",
+        "desc": "主题与强调色、工作区背景图、中英双语、屏幕共享隐私模式，以及基于 Solsynth Express 的应用内更新。"
       }
     },
     "platforms": {
@@ -1173,7 +1171,7 @@
     }
   },
   "groovyBox": {
-    "tagline": "本地优先的 Flutter 音乐播放器，支持 OpenSubsonic、Jellyfin、Apple Music 与本地导入音频 —— 自带离线缓存、逐行歌词与动态取色。",
+    "tagline": "本地优先的 Flutter 音乐播放器，支持 OpenSubsonic、Jellyfin、Apple Music、网易云音乐与本地音频 —— 自带离线缓存、逐行歌词与动态取色。",
     "badgeOpenSubsonic": "多源曲库",
     "badgeOffline": "本地优先 & 离线",
     "badgeLyrics": "逐行歌词",
@@ -1181,20 +1179,20 @@
     "about": {
       "badge": "关于",
       "title": "不依附于单一服务器的音乐曲库",
-      "desc": "GroovyBox 支持从 OpenSubsonic 兼容服务器（Navidrome、Jellyfin、Gonic、Airsonic）、Jellyfin 与 Apple Music 串流播放，也能直接导入设备本地音频。所有歌曲、歌词、接口缓存与播放记录都保存在本地同一个 SQLite 曲库中 —— 即使断开某个音源，你的历史依然保留；就算没有网络，音乐也能继续播放。"
+      "desc": "GroovyBox 将 OpenSubsonic 服务器（Navidrome、Jellyfin、Gonic、Airsonic）、Jellyfin、Apple Music、网易云音乐与本地音频文件汇聚在同一个简洁流畅的界面中。没有强制的初始化门槛，打开即可进入曲库；所有曲目、歌词、缓存数据与播放历史都保存在本地 SQLite 数据库中，即使离线或更换音源，你的曲库与记录也始终属于你。"
     },
     "aboutCard": {
       "sources": {
         "title": "统一的多音源抽象层",
-        "desc": "将 OpenSubsonic、Jellyfin、Apple Music 与本地文件映射到同一套音源无关的曲库模型。"
+        "desc": "将 OpenSubsonic、Jellyfin、Apple Music、网易云音乐与本地文件映射到同一套音源无关的曲库模型。"
       },
       "localFirst": {
         "title": "本地优先的 SQLite 曲库",
-        "desc": "标准化曲目信息、HTTP 响应缓存、离线下载与播放事件全部保存在本机，断网也能流畅浏览与播放。"
+        "desc": "曲目信息、响应缓存、离线下载与播放历史全部保存在本机，断网也能流畅浏览与播放。"
       },
       "glacier": {
-        "title": "冰川纸张与液态玻璃",
-        "desc": "以应用图标的青色或当前专辑封面动态取色，搭配温润的 Island 卡片与悬浮液态玻璃播放栏。"
+        "title": "Liquid Glass 与卡片语言",
+        "desc": "悬浮的 Liquid Glass 底部导航胶囊与平滑展开的播放栏，搭配清晰易读的纯色卡片与专辑封面动态取色。"
       }
     },
     "features": {
@@ -1202,52 +1200,52 @@
       "title": "为跨曲库聆听体验而设计",
       "desc": "一个播放器、一个本地曲库，以及在多个音源之间的无缝回退。",
       "providers": {
-        "title": "四种音源，一个曲库",
-        "desc": "同时接入 OpenSubsonic、Jellyfin、Apple Music（MusicKit）以及本地文件。"
+        "title": "五种音源，一个曲库",
+        "desc": "同时接入 OpenSubsonic、Jellyfin、Apple Music（MusicKit）、自托管网易云音乐服务以及本地音频。"
       },
       "catalog": {
-        "title": "跨源曲目指纹合并",
-        "desc": "不同服务器上的同一首录音会自动关联到同一条本地曲目记录，跨音源保留歌词与播放历史。"
+        "title": "跨源曲目关联",
+        "desc": "不同服务器中的同一首歌曲会自动关联到同一个曲目记录，即使移除或更换音源，歌词与播放历史依然保留。"
       },
       "import": {
         "title": "本地音频导入",
-        "desc": "将设备上的音频复制进应用存储，自动在后台解析 ID3 / Vorbis / MP4 标签、内嵌封面与歌词。"
+        "desc": "直接从设备导入音频文件，自动解析内嵌标签、封面与歌词并纳入统一曲库。"
       },
       "offline": {
         "title": "离线缓存与下载",
-        "desc": "所有曲库 JSON 读取均会本地缓存以便离线浏览，并支持单曲、整张专辑或歌单的离线下载。"
+        "desc": "自动缓存曲库页面以便离线浏览，并支持下载单曲、整张专辑或歌单，断网或断开服务器后仍可播放。"
       },
       "lyrics": {
-        "title": "逐行歌词与翻译",
-        "desc": "支持服务器与 LRCLIB 歌词，提供本地罗马音注音，以及可选的 Google 或 Solar Network AI 歌词翻译。"
+        "title": "同步歌词与翻译",
+        "desc": "Apple Music 风格点击跳转歌词，自动从网易云、LRCLIB、Apple Music 与本地标签解析，支持本地罗马音与缓存的 Solar Network AI 翻译。"
       },
       "dynamicColor": {
         "title": "封面动态取色",
-        "desc": "使用 Material Color Utilities 提取当前播放封面的主色调并驱动全局配色，无封面时自动回归标志性的青色。"
+        "desc": "自动从当前播放歌曲的专辑封面提取主题色驱动全局配色，无封面时自动回归标志性的青色。"
       },
       "smartShuffle": {
-        "title": "智能随机漫游",
-        "desc": "综合红心收藏、播放历史与精选推荐生成混音队列，自动打散同艺人曲目并提供流派与情绪分区。"
+        "title": "智能随机",
+        "desc": "结合红心收藏、播放历史与推荐歌单生成混音队列，智能错开相同歌手，并按流派与心情分组展示。"
       },
       "dashboard": {
-        "title": "可定制探索主页",
-        "desc": "自由调整探索页各栏目的顺序、折叠或隐藏状态，并将喜欢的歌单固定为独立栏目。"
+        "title": "可定制探索页",
+        "desc": "自由折叠或排序探索页栏目，并将喜欢的歌单置顶到主页。"
       },
       "infinite": {
-        "title": "无限续播",
-        "desc": "当播放队列播完时，自动向最后一首歌的来源请求相似曲目并追加到队列末尾。"
+        "title": "无限播放",
+        "desc": "队列播放完毕后自动向当前音源请求相似歌曲并续播。"
       },
       "preferred": {
-        "title": "首选音源与自动回退",
-        "desc": "可指定首选播放音源，混合歌单也会优先从音质最好的源打开，失败时自动尝试其他可用副本。"
+        "title": "首选曲库与跨源回退",
+        "desc": "可指定首选播放曲库；当某个音源的曲目不可用或仅限试听时，自动从其他已连接曲库查找完整版本播放。"
       },
       "stats": {
         "title": "听歌统计",
-        "desc": "基于播放事件表的聚合查询，实时展示累计播放次数、聆听时长、最常听艺人、热门单曲与最近播放。"
+        "desc": "查看总播放次数、累计听歌时长、最常播放歌曲与歌手统计。"
       },
       "desktop": {
-        "title": "桌面体验与媒体控制",
-        "desc": "无边框桌面窗口外壳、播放器全键盘快捷键支持，以及全平台系统媒体会话与锁屏控制。"
+        "title": "快捷键与媒体控制",
+        "desc": "完整播放器键盘快捷键（Space、Escape、方向键、L）、系统媒体中心集成与简体中文 / English 双语支持。"
       }
     },
     "download": {

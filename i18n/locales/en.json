@@ -235,7 +235,7 @@
   "events.tags": "Tags",
   "events.all": "All Events",
   "events.clearFilter": "Clear filter",
-  "solarNetwork.tagline": "A calm social network for expressing yourself and meeting people.",
+  "solarNetwork.tagline": "A peaceful, cross-platform social network for expressing yourself freely and connecting with others.",
   "solarNetwork.getStarted": "Get Started",
   "solarNetwork.docs": "Docs",
   "solarNetwork.download.btn": "Download",
@@ -243,62 +243,60 @@
   "solarNetwork.download.release.viewOnGithub": "View source on GitHub",
   "solarNetwork.about.badge": "About",
   "solarNetwork.about.title": "About Solar Network",
-  "solarNetwork.about.desc": "Solian (also known as Solar Network) is a social platform for expressing yourself and connecting with others. We don't aim to replace any mainstream platform — just to offer another calm, harmonious community.",
+  "solarNetwork.about.desc": "Solian (also known as Solar Network) is a cross-platform social network designed to help you express yourself freely and connect with others in a calm, customizable space. Available on iOS, macOS, Android, Windows, Linux, and Web, it brings together a modular home dashboard, real-time messaging, interest-based communities, and rich publishing tools in one unified app.",
   "solarNetwork.features.badge": "Features",
   "solarNetwork.features.title": "Features",
-  "solarNetwork.features.desc": "From daily socializing to interest-based communities, a complete social experience.",
-  "solarNetwork.features.timeline.title": "Timeline",
-  "solarNetwork.features.timeline.desc": "Browse by time, popularity, or recommendations. Follow people and get their updates in real time.",
+  "solarNetwork.features.desc": "From a modular home dashboard and E2EE messaging to interest-based communities, all in one unified app.",
+  "solarNetwork.features.timeline.title": "Timeline & Rich Content",
+  "solarNetwork.features.timeline.desc": "Chronological feed supporting short posts, long-form articles, blogs, and post chaining (threads), authored in a Markdown-based rich text editor with extended syntax.",
   "solarNetwork.features.reactions.title": "Reactions",
   "solarNetwork.features.reactions.desc": "More than likes. React with love, laughter, surprise, or contemplation, on posts and comments alike.",
-  "solarNetwork.features.posts.title": "Posts, Articles & Moments",
-  "solarNetwork.features.posts.desc": "Short posts, long articles, and stories that disappear. Markdown, images, videos, and embeds all work.",
-  "solarNetwork.features.chat.title": "Instant Messaging",
-  "solarNetwork.features.chat.desc": "Real-time chat, one-on-one or in groups.",
-  "solarNetwork.features.realms.title": "Realms",
-  "solarNetwork.features.realms.desc": "Communities organized around shared interests. Find your people.",
-  "solarNetwork.features.oauth.title": "OAuth Integration",
-  "solarNetwork.features.oauth.desc": "Secure third-party sign-in. Multiple providers, no extra passwords to remember.",
-  "solarNetwork.features.checkin.title": "Check-in",
-  "solarNetwork.features.checkin.desc": "Share your location and daily status. Check in to build a timeline of where you've been, and find people and places nearby.",
+  "solarNetwork.features.posts.title": "Posts, Articles & Threads",
+  "solarNetwork.features.posts.desc": "Short posts, long-form articles, blogs, and post chaining (threads) with Markdown extended syntax, images, videos, and embeds.",
+  "solarNetwork.features.chat.title": "Instant Messaging & E2EE",
+  "solarNetwork.features.chat.desc": "Real-time 1-on-1 and group chats with voice messages, emoji reactions, read receipts, LiveKit/WebRTC calls, OpenMLS end-to-end encryption, and L4 Relay Route.",
+  "solarNetwork.features.realms.title": "Realms & Workspaces",
+  "solarNetwork.features.realms.desc": "Join interest-based communities (Realms) and collaborate with others in shared Workspaces.",
+  "solarNetwork.features.oauth.title": "Passkeys & OAuth",
+  "solarNetwork.features.oauth.desc": "Modern passwordless sign-in with WebAuthn passkeys alongside OAuth integration.",
+  "solarNetwork.features.checkin.title": "Check-in & Tasks",
+  "solarNetwork.features.checkin.desc": "Share locations and statuses, and keep track of personal tasks and special dates.",
   "solarNetwork.features.countdown.title": "Countdown",
   "solarNetwork.features.countdown.desc": "Countdowns for birthdays, anniversaries, and holidays. Share them with friends, set reminders, and celebrate on time.",
   "solarNetwork.features.polls.title": "Polls",
   "solarNetwork.features.polls.desc": "Polls for single-choice, multiple-choice, or ranked voting. Set deadlines, attach images, and watch results come in.",
-  "solarNetwork.features.rss.title": "RSS Reader",
-  "solarNetwork.features.rss.desc": "Follow blogs, news sites, and creators over RSS. Organize feeds into folders, mark articles read, and keep up in one reader.",
-  "solarNetwork.features.wallet.title": "Wallet",
-  "solarNetwork.features.wallet.desc": "Earn points for posting, reacting, and joining in. Spend them on premium features, virtual gifts, or tips for creators.",
+  "solarNetwork.features.wallet.title": "Wallet & Tickets",
+  "solarNetwork.features.wallet.desc": "Built-in credits and wallet with billing and orders, alongside support tickets.",
   "solarNetwork.features.stickers.title": "Stickers",
   "solarNetwork.features.stickers.desc": "Express yourself with custom stickers.",
   "solarNetwork.features.editor.title": "Rich Text Editor",
   "solarNetwork.features.editor.desc": "A Markdown editor with extended syntax.",
-  "solarNetwork.features.files.title": "File Management",
-  "solarNetwork.features.files.desc": "Upload and manage files — images, documents, audio, and video.",
+  "solarNetwork.features.files.title": "Drive & File Management",
+  "solarNetwork.features.files.desc": "Built-in Drive for uploading and managing images, documents, audio, and video.",
   "solarNetwork.features.social.title": "Social Features",
-  "solarNetwork.features.social.desc": "Friends lists, follow requests, and blocklists. Choose who sees your content, messages you, and interacts with your posts.",
+  "solarNetwork.features.social.desc": "Manage friends, mute/block lists, custom stickers, and profile boards.",
   "solarNetwork.features.collections.title": "Post Collections",
   "solarNetwork.features.collections.desc": "Save posts into themed collections and reading lists, and share your picks with followers.",
-  "solarNetwork.features.fediverse.title": "Fediverse",
-  "solarNetwork.features.fediverse.desc": "Connect to the decentralized web over ActivityPub. Talk to users on Mastodon, Pixelfed, Misskey, and other federated platforms, and keep control of your data.",
-  "solarNetwork.features.achievements.title": "Achievements & Progress",
-  "solarNetwork.features.achievements.desc": "Badges for your first post, streaks, and community contributions. Check your progress and compare with friends.",
+  "solarNetwork.features.fediverse.title": "Fediverse (Beta)",
+  "solarNetwork.features.fediverse.desc": "Experimental ActivityPub support for interacting with other federated instances.",
+  "solarNetwork.features.achievements.title": "Progressions",
+  "solarNetwork.features.achievements.desc": "Track your Progression milestones and achievements across the community.",
   "solarNetwork.features.gallery.title": "Photo Gallery",
   "solarNetwork.features.gallery.desc": "Share your photos in albums.",
   "solarNetwork.features.subscription.title": "Subscriptions",
   "solarNetwork.features.subscription.desc": "Follow creators and get notified when they post.",
   "solarNetwork.features.more.title": "And More",
-  "solarNetwork.features.more.desc": "New features ship often, driven by community feedback. Join the beta to try them first.",
-  "solarNetwork.features.dashboard.title": "Dashboard",
-  "solarNetwork.features.dashboard.desc": "A personal overview: track activity and manage settings.",
+  "solarNetwork.features.more.desc": "Rolling updates with new features driven by community feedback.",
+  "solarNetwork.features.dashboard.title": "Modular Home Dashboard",
+  "solarNetwork.features.dashboard.desc": "Personalize your dashboard with a live clock, festival countdowns, weather, daily oracle, poetry, online friends, recent chats, and highlighted posts.",
   "solarNetwork.features.events.title": "Events",
-  "solarNetwork.features.events.desc": "Mark important dates and share them with friends on Solar Network.",
-  "solarNetwork.features.eventCalendar.title": "Event Calendar",
-  "solarNetwork.features.eventCalendar.desc": "See upcoming events in a calendar view.",
+  "solarNetwork.features.events.desc": "Plan community events and mark important dates with friends.",
+  "solarNetwork.features.eventCalendar.title": "Shared Calendar",
+  "solarNetwork.features.eventCalendar.desc": "Plan community events on a shared calendar alongside personal tasks and special dates.",
   "solarNetwork.features.presences.title": "Profile Presences",
   "solarNetwork.features.presences.desc": "Share what you're up to right now.",
-  "solarNetwork.features.developerHub.title": "Developer Hub",
-  "solarNetwork.features.developerHub.desc": "API docs, SDKs, OAuth app registration, integration management, and usage analytics.",
+  "solarNetwork.features.developerHub.title": "Developer Hub & Plugins",
+  "solarNetwork.features.developerHub.desc": "API docs, SDKs, OAuth app registration, and community-built plugins to extend Solian.",
   "solarNetwork.aboutCard.peaceful.title": "Peaceful & Harmonious",
   "solarNetwork.aboutCard.peaceful.desc": "A social space away from the noise — share your life quietly with like-minded people.",
   "solarNetwork.aboutCard.developer.title": "Developer Friendly",
@@ -1039,14 +1037,14 @@
     }
   },
   "maidKit": {
-    "tagline": "A cross-platform SSH server manager — non-intrusive maintenance for the servers you look after.",
+    "tagline": "A calm, cross-platform SSH server manager & operations workspace — non-intrusive maintenance for the servers you look after.",
     "openSource": "AGPL-3.0",
     "badgeSsh": "100% SSH",
-    "badgeCrossPlatform": "Desktop & Mobile",
+    "badgeCrossPlatform": "Desktop, Mobile & Web",
     "about": {
       "badge": "About",
       "title": "Server care without footprint",
-      "desc": "MaidKit is the toolkit LittleSheep uses when acting as a “maid” for servers. Everything runs over SSH — no agents to install, no extra attack surface on the host. Built with Flutter for desktop and mobile, with the same calm, functional approach as the Island desktop apps."
+      "desc": "MaidKit is a collection of tools built by LittleSheep for acting as a “maid” to your servers. Day-to-day management is 100% SSH-based and non-intrusive — nothing needs to be installed on your hosts. When you want fleet-wide metrics, alarms, and push notifications, the optional MaidCafe Cloud layer adds a lightweight, outbound-only daemon with zero open inbound ports. Built with Flutter for macOS, Windows, Linux, iOS, Android, and Web."
     },
     "aboutCard": {
       "ssh": {
@@ -1055,32 +1053,32 @@
       },
       "crossPlatform": {
         "title": "Anywhere you work",
-        "desc": "Flutter builds for desktop and mobile so you can check load, open a terminal, or push a snippet from wherever you are."
+        "desc": "Runs across desktop, mobile, and Web (via MaidCafe over WebSocket/HTTP) so you can check load, open a terminal, or push a snippet anywhere."
       },
       "vault": {
         "title": "Encrypted vault",
-        "desc": "AES-GCM 256-bit credential storage with PBKDF2 key derivation, biometric unlock, and encrypted backup archives."
+        "desc": "AES-GCM 256-bit credential storage with PBKDF2 key derivation, biometric unlock, .mkb backups, and optional Solar Network cloud sync."
       }
     },
     "features": {
       "badge": "Features",
       "title": "Everything a careful operator needs",
-      "desc": "From live metrics and a full terminal to containers, projects, and reusable scripts — one calm workspace.",
+      "desc": "From live metrics, MaidTerm, and tmux control mode to containers, projects, and reusable scripts — one calm workspace.",
       "dashboard": {
         "title": "Server dashboard",
-        "desc": "Grid of server cards with live status, load, memory, and uptime so you see health at a glance."
+        "desc": "Live server cards showing status, network/SSH latency, load, memory, uptime, and MaidCafe health score, organized with groups, tags, and pinned runtimes."
       },
       "activity": {
         "title": "Activity charts",
-        "desc": "Real-time CPU, memory, network, and disk charts for the servers you are watching."
+        "desc": "Real-time CPU, memory, network, and disk charts with daemon-backed history for the servers you are watching."
       },
       "terminal": {
-        "title": "Full SSH terminal",
-        "desc": "Split panes, drag-and-drop tabs, and a command palette — powered by Ghostty or xterm renderers."
+        "title": "MaidTerm & tmux control mode",
+        "desc": "Browser-style tabs, split panes, command palette, OSC 52 clipboard sync, and automatic tmux session attachment — powered by MaidTerm (libghostty-vt) and Web xterm3."
       },
       "files": {
         "title": "SFTP file browser",
-        "desc": "Dual-pane browser with drag-and-drop transfers and an in-app editor for quick fixes."
+        "desc": "Dual-pane SFTP browser with drag-and-drop recursive transfers, syntax-highlighted editor, and MaidCafe file API support on Web."
       },
       "services": {
         "title": "Services",
@@ -1099,12 +1097,12 @@
         "desc": "Edit scheduled tasks, manage packages (apt, dnf, and more), and control UFW, firewalld, nftables, or iptables."
       },
       "tunnels": {
-        "title": "Tunnels, proxy & jump hosts",
-        "desc": "Local and remote port forwarding with saved presets, HTTP CONNECT or SOCKS5 proxy, and hopping through another managed server."
+        "title": "Connections, tunnels & serial",
+        "desc": "Connect over SSH, local/remote Serial ports, or MaidCafe-only routes; supports jump hosts, per-server HTTP CONNECT / SOCKS5 proxies, and port forwarding presets."
       },
       "containers": {
-        "title": "Containers",
-        "desc": "Docker and Podman lifecycle control, Compose project grouping, image management, and runtime install help."
+        "title": "Containers & managed stacks",
+        "desc": "Docker and Podman lifecycle control, image update checks, and MaidCafe-managed Compose stacks with live streaming output."
       },
       "projects": {
         "title": "Deployment projects",
@@ -1116,7 +1114,7 @@
       },
       "security": {
         "title": "Credential security",
-        "desc": "AES-GCM vault, 310,000-iteration PBKDF2, biometric unlock, and encrypted .mkb backups."
+        "desc": "AES-GCM 256-bit vault, 310,000-iteration PBKDF2, biometric unlock, .mkb backups, and optional per-vault encrypted cloud sync via Solar Network."
       },
       "databases": {
         "title": "Databases",
@@ -1124,15 +1122,15 @@
       },
       "tailscale": {
         "title": "Tailscale",
-        "desc": "Connect over your tailnet with an embedded node — no Tailscale app required."
+        "desc": "Connect over your tailnet with an embedded node on macOS and Linux — no separate Tailscale app required."
       },
       "maidcafe": {
-        "title": "MaidCafe Cloud",
-        "desc": "Optional fleet layer: an outbound-only daemon streams live metrics, evaluates alarm thresholds locally, and exposes an audit log and CI/CD API credentials."
+        "title": "MaidCafe & MaidFlow",
+        "desc": "Optional outbound-only Go daemon (or SSH stdio mode) for local health scoring, SSE metrics, cron jobs, container log alerts, audit logs, and GitHub Actions CI/CD via MaidFlow."
       },
       "agent": {
         "title": "AI agent",
-        "desc": "Chat with an agent that operates your servers through tools. Bring your own AI provider; proposed actions need your approval before they run."
+        "desc": "Chat with an AI operator (bring your own provider or use Solar Network AI) with {'@'} mentions, file/log attachments, reusable skills, and approval review before execution."
       },
       "github": {
         "title": "GitHub",
@@ -1140,11 +1138,11 @@
       },
       "mcp": {
         "title": "Local MCP server",
-        "desc": "Expose MaidKit's SSH servers, snippets, and skills to other agents on this machine via Model Context Protocol."
+        "desc": "Expose MaidKit's SSH servers, snippets, and skills to Claude Desktop or any Model Context Protocol client."
       },
       "settings": {
-        "title": "Settings",
-        "desc": "Theme and accent color, terminal renderer and scheme, connect on startup, and hide server addresses when sharing your screen."
+        "title": "Calm customization & updates",
+        "desc": "Themes, accent colors, workspace backgrounds, English / 简体中文 UI, screen-share privacy mode, and Solsynth Express updates."
       }
     },
     "platforms": {
@@ -1174,7 +1172,7 @@
     }
   },
   "groovyBox": {
-    "tagline": "A local-first Flutter music player for OpenSubsonic, Jellyfin, Apple Music, and imported audio — with offline caching, synced lyrics, and dynamic color.",
+    "tagline": "A local-first Flutter music player for OpenSubsonic, Jellyfin, Apple Music, NetEase Cloud Music, and local audio — with offline caching, synced lyrics, and dynamic color.",
     "badgeOpenSubsonic": "OpenSubsonic & more",
     "badgeOffline": "Local-first & offline",
     "badgeLyrics": "Synced lyrics",
@@ -1182,20 +1180,20 @@
     "about": {
       "badge": "About",
       "title": "Your music library, independent of the server",
-      "desc": "GroovyBox streams from OpenSubsonic-compatible servers (Navidrome, Jellyfin, Gonic, Airsonic), Jellyfin, and Apple Music, while also playing audio imported directly from your device. Every song, lyric, cached response, and play event lives in a single local SQLite catalog — so disconnecting a source never erases your history, and your music keeps playing even when the network drops."
+      "desc": "GroovyBox brings together OpenSubsonic servers (Navidrome, Jellyfin, Gonic, Airsonic), Jellyfin, Apple Music, NetEase Cloud Music, and local audio files in one calm, responsive app. There is no setup gate — it opens straight into your library, and every song, lyric, cached response, and play event lives in a local SQLite catalog so your collection stays yours even offline or when switching sources."
     },
     "aboutCard": {
       "sources": {
         "title": "Unified multi-source layer",
-        "desc": "OpenSubsonic, Jellyfin, Apple Music, and local files mapped onto one provider-neutral library."
+        "desc": "OpenSubsonic, Jellyfin, Apple Music, NetEase Cloud Music, and local files mapped onto one provider-neutral library."
       },
       "localFirst": {
         "title": "Local-first SQLite catalog",
-        "desc": "Canonical tracks, HTTP answer caching, downloaded streams, and play history live on your device for instant offline playback."
+        "desc": "Canonical tracks, cached metadata, offline downloads, and play history live on your device for instant offline playback."
       },
       "glacier": {
-        "title": "Glacier paper & liquid glass",
-        "desc": "Seeded by the icon's teal or each track's cover art, with tonal island cards and a floating liquid-glass now-playing dock."
+        "title": "Liquid Glass & island cards",
+        "desc": "Floating Liquid Glass tab capsule and morphing now-playing dock paired with clean tonal cards and dynamic cover-art theming."
       }
     },
     "features": {
@@ -1203,52 +1201,52 @@
       "title": "Built for listening across every library",
       "desc": "One player, one local catalog, and seamless fallback across every source you connect.",
       "providers": {
-        "title": "Four source types, one library",
-        "desc": "Connect OpenSubsonic, Jellyfin, Apple Music (via MusicKit), or local device storage."
+        "title": "Five source types, one library",
+        "desc": "Connect OpenSubsonic, Jellyfin, Apple Music (MusicKit), self-hosted NetEase Cloud Music bridges, or local audio files."
       },
       "catalog": {
         "title": "Canonical track identity",
-        "desc": "Two servers carrying the same recording merge into one canonical track with separate source links, preserving history across sources."
+        "desc": "Two servers carrying the same song link to one canonical track — keeping your lyrics and play history intact even if a source is removed."
       },
       "import": {
         "title": "Local audio import",
-        "desc": "Copy MP3, FLAC, M4A, and other tracks into app storage with automatic ID3/Vorbis/MP4 tag, embedded cover, and lyrics extraction."
+        "desc": "Import audio files directly from your device with automatic tag, cover art, and embedded lyrics extraction."
       },
       "offline": {
         "title": "Offline cache & downloads",
-        "desc": "Every JSON library read is cached locally for offline browsing, and individual tracks, albums, or playlists can be downloaded for offline play."
+        "desc": "Automatic response caching lets you browse offline, and tracks, albums, or playlists can be downloaded to play even if a server is disconnected."
       },
       "lyrics": {
         "title": "Synced lyrics & translation",
-        "desc": "Apple Music–style scrolling lyrics from servers or LRCLIB, with local romanization and optional Google or Solar Network AI translation."
+        "desc": "Apple Music–style tap-to-seek lyrics resolved from NetEase, LRCLIB, Apple Music, and local tags, with local romanization and cached Solar Network AI translation."
       },
       "dynamicColor": {
         "title": "Dynamic cover color",
-        "desc": "Material Color Utilities scores each playing cover to seed the app's color scheme, falling back to GroovyBox teal for coverless tracks."
+        "desc": "Extracts a seed color from the currently playing album cover to theme the entire interface, falling back to GroovyBox teal."
       },
       "smartShuffle": {
         "title": "Smart shuffle",
-        "desc": "Generates a balanced mix from hearts, play history, and curated shelves, interleaved by artist with genre and mood buckets."
+        "desc": "Builds a balanced mix from your favorites, listening history, and curated shelves, interleaving artists and grouping tracks by mood and genre."
       },
       "dashboard": {
-        "title": "Customizable dashboard",
-        "desc": "Reorder, fold, or hide Explore shelves and pin favorite playlists as their own sections right on the home screen."
+        "title": "Customizable explore",
+        "desc": "Reorder or collapse Explore shelves and pin favorite playlists right on the home screen."
       },
       "infinite": {
         "title": "Infinite playback",
-        "desc": "When the queue ends, GroovyBox asks the last track's source for similar songs and appends them automatically."
+        "desc": "Automatically appends similar tracks from your connected library when the queue ends."
       },
       "preferred": {
         "title": "Preferred library & fallback",
-        "desc": "Pick a preferred source for playback so mixed queues stream from your highest-quality copy, with automatic fallback if a source fails."
+        "desc": "Pick a preferred library for playback, or automatically fall back to another connected copy when a track is unavailable or preview-only."
       },
       "stats": {
         "title": "Listening stats",
-        "desc": "Aggregate SQL queries over play events track total plays, listening time, top artists, top tracks, and recent plays."
+        "desc": "Track total plays, time listened, top tracks, and top artists directly from your local play history."
       },
       "desktop": {
         "title": "Desktop & media controls",
-        "desc": "Frameless desktop window shell, full keyboard shortcuts in the player, and system media session integration on every platform."
+        "desc": "Full-player keyboard shortcuts (Space, Escape, arrows, L), system media session integration, and English / 简体中文 support."
       }
     },
     "download": {

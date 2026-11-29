@@ -53,7 +53,7 @@ const features = computed(() =>
 definePageMeta({
   title: 'GroovyBox',
   description:
-    'A local-first Flutter music player for OpenSubsonic, Jellyfin, Apple Music, and imported audio.',
+    'A local-first Flutter music player for OpenSubsonic, Jellyfin, Apple Music, NetEase Cloud Music, and imported audio.',
 })
 
 useSeoMeta({

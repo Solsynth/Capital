@@ -68,7 +68,7 @@ const features = computed(() =>
 
 definePageMeta({
   title: 'MaidKit',
-  description: 'Cross-platform SSH server manager — non-intrusive maintenance over SSH.',
+  description: 'A calm, cross-platform SSH server manager & operations workspace.',
 })
 
 useSeoMeta({

@@ -55,7 +55,7 @@ const { data: allProducts } = await useAsyncData(`products-list-${lang.value}`, 
     query: { slugs: slugs.join(',') },
   }).catch(() => ({ summaries: {} }))
 
-  return products.map((p, i) => {
+  return sortProducts(products.map((p, i) => {
     const slug = slugs[i]
     const summary = summaries[slug]
 
@@ -76,7 +76,7 @@ const { data: allProducts } = await useAsyncData(`products-list-${lang.value}`, 
       averageRating: Number(summary?.average ?? 0) || 0,
       reviewCount: Number(summary?.count ?? 0) || 0,
     }
-  })
+  }))
 })
 
 const seriesList = computed(() => {
