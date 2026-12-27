@@ -1,11 +1,11 @@
 {
   "title": "Solar Network",
-  "description": "宁静的跨平台社交网络，集可定制仪表盘、实时通讯、兴趣社区与富文本创作于一体。",
+  "description": "宁静的跨平台社交网络，集可定制仪表盘、端到端加密通讯、兴趣社区与富文本创作于一体。",
   "icon": "/images/solar-network/icon.png",
   "background": "/images/solar-network/main-visual.webp",
   "url": "https://web.solian.app",
   "repo": "https://github.com/Solsynth/Solian",
-  "version": "3.7.0",
+  "version": "4.3.0",
   "distributionProductId": "5260a14a-97f3-431c-9c2a-b174a4de7d97",
   "releasedDate": "2024-03-16",
   "hasPage": true,
@@ -15,5 +15,5 @@
     "ACG"
   ],
   "series": "Solar Network",
-  "color": "#6366F1"
+  "color": "#7D80BA"
 }

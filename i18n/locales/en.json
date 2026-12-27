@@ -243,7 +243,7 @@
   "solarNetwork.download.release.viewOnGithub": "View source on GitHub",
   "solarNetwork.about.badge": "About",
   "solarNetwork.about.title": "About Solar Network",
-  "solarNetwork.about.desc": "Solian (also known as Solar Network) is a cross-platform social network designed to help you express yourself freely and connect with others in a calm, customizable space. Available on iOS, macOS, Android, Windows, Linux, and Web, it brings together a modular home dashboard, real-time messaging, interest-based communities, and rich publishing tools in one unified app.",
+  "solarNetwork.about.desc": "Solian (also known as Solar Network) is a cross-platform social network designed to help you express yourself freely and connect with others in a calm, customizable space. Available on iOS, macOS, Android, Windows, Linux, and Web, it brings together a modular home dashboard, end-to-end encrypted messaging, interest-based communities, and rich publishing tools in one unified app.",
   "solarNetwork.features.badge": "Features",
   "solarNetwork.features.title": "Features",
   "solarNetwork.features.desc": "From a modular home dashboard and E2EE messaging to interest-based communities, all in one unified app.",
@@ -299,8 +299,8 @@
   "solarNetwork.features.developerHub.desc": "API docs, SDKs, OAuth app registration, and community-built plugins to extend Solian.",
   "solarNetwork.aboutCard.peaceful.title": "Peaceful & Harmonious",
   "solarNetwork.aboutCard.peaceful.desc": "A social space away from the noise — share your life quietly with like-minded people.",
-  "solarNetwork.aboutCard.developer.title": "Developer Friendly",
-  "solarNetwork.aboutCard.developer.desc": "Native syntax highlighting, code snippet sharing, and integration with your favorite tools.",
+  "solarNetwork.aboutCard.developer.title": "Extensible by Design",
+  "solarNetwork.aboutCard.developer.desc": "Community-built plugins extend Solian without waiting for a release, alongside APIs and SDKs for building your own client.",
   "solarNetwork.aboutCard.open.title": "Open Ecosystem",
   "solarNetwork.aboutCard.open.desc": "Fully documented APIs, transparent rate limits, and risk controls. A solid starting point for your own client or third-party apps.",
   "solarNetwork.journey.title": "Start Your Journey",
@@ -1074,7 +1074,7 @@
       },
       "terminal": {
         "title": "MaidTerm & tmux control mode",
-        "desc": "Browser-style tabs, split panes, command palette, OSC 52 clipboard sync, and automatic tmux session attachment — powered by MaidTerm (libghostty-vt) and Web xterm3."
+        "desc": "Browser-style tabs, split panes, command palette, OSC 52 clipboard sync, automatic tmux session attachment, and workspace layout restore on relaunch — powered by MaidTerm (libghostty-vt) and Web xterm3."
       },
       "files": {
         "title": "SFTP file browser",
@@ -1130,11 +1130,11 @@
       },
       "agent": {
         "title": "AI agent",
-        "desc": "Chat with an AI operator (bring your own provider or use Solar Network AI) with {'@'} mentions, file/log attachments, reusable skills, and approval review before execution."
+        "desc": "Chat with an AI operator (bring your own provider or use Solar Network AI) with model auto-discovery, reasoning effort, {'@'} mentions, file/screenshot/log attachments, MCP tools, reusable skills, and approval review before execution."
       },
-      "github": {
-        "title": "GitHub",
-        "desc": "Sign in with device flow, pin repositories, and follow workflow runs, pull requests, and releases."
+      "importExport": {
+        "title": "Import, export & keys",
+        "desc": "Import connections from OpenSSH configs and other formats, export configurations, and generate SSH keys or credentials in-app."
       },
       "mcp": {
         "title": "Local MCP server",
@@ -1142,7 +1142,7 @@
       },
       "settings": {
         "title": "Calm customization & updates",
-        "desc": "Themes, accent colors, workspace backgrounds, English / 简体中文 UI, screen-share privacy mode, and Solsynth Express updates."
+        "desc": "System, light and dark themes, accent colors, workspace backgrounds, English / 简体中文 UI, screen-share privacy mode, What's New changelog, and Solsynth Express updates."
       }
     },
     "platforms": {
@@ -1192,8 +1192,8 @@
         "desc": "Canonical tracks, cached metadata, offline downloads, and play history live on your device for instant offline playback."
       },
       "glacier": {
-        "title": "Liquid Glass & island cards",
-        "desc": "Floating Liquid Glass tab capsule and morphing now-playing dock paired with clean tonal cards and dynamic cover-art theming."
+        "title": "Island cards & dynamic color",
+        "desc": "Floating tab capsule and morphing now-playing dock paired with clean tonal cards and cover-art theming."
       }
     },
     "features": {
@@ -1202,7 +1202,7 @@
       "desc": "One player, one local catalog, and seamless fallback across every source you connect.",
       "providers": {
         "title": "Five source types, one library",
-        "desc": "Connect OpenSubsonic, Jellyfin, Apple Music (MusicKit), self-hosted NetEase Cloud Music bridges, or local audio files."
+        "desc": "Connect OpenSubsonic, Jellyfin, Apple Music (MusicKit, with personal mixes, radio and endless stations), self-hosted NetEase Cloud Music bridges, or local audio files."
       },
       "catalog": {
         "title": "Canonical track identity",
@@ -1222,7 +1222,7 @@
       },
       "dynamicColor": {
         "title": "Dynamic cover color",
-        "desc": "Extracts a seed color from the currently playing album cover to theme the entire interface, falling back to GroovyBox teal."
+        "desc": "Extracts a seed color from the currently playing album cover to theme the entire interface, falling back to the app's light-gray brand color."
       },
       "smartShuffle": {
         "title": "Smart shuffle",
@@ -1230,7 +1230,7 @@
       },
       "dashboard": {
         "title": "Customizable explore",
-        "desc": "Reorder or collapse Explore shelves and pin favorite playlists right on the home screen."
+        "desc": "Reorder or collapse Explore shelves, pin favorite playlists, and keep your favorites above everything else in the library."
       },
       "infinite": {
         "title": "Infinite playback",
@@ -1257,8 +1257,90 @@
       "desc": "Found a bug or have a feature idea? Open an issue in the repository and we will take a look."
     }
   },
+  "snya": {
+    "tagline": "A calm Solar Network companion — chat with Personality Core agents through durable runs, memories, knowledge bases and plugins that load on demand.",
+    "badgeSolar": "Solar Network",
+    "badgeRuns": "Durable async runs",
+    "badgeKnowledge": "Knowledge bases",
+    "sourceCta": "Source",
+    "about": {
+      "badge": "About",
+      "title": "A companion that keeps the thread",
+      "desc": "Snya is a Solar Network companion app from Solsynth, formerly called Persynth. Sign in with your Solar Network account and it opens on a conversation with a Personality Core agent: replies render as Markdown on the thread, reasoning and tool traces stay folded until you want them, and conversations can be grouped, with each group keeping its own pinned memories. The same build runs on macOS, Windows, Linux, iOS, Android and the web."
+    },
+    "aboutCard": {
+      "signIn": {
+        "title": "Your Solar Network account",
+        "desc": "OAuth with PKCE on native apps and the device flow on the web. The sign-in gate sits in front of the conversation, so a launch with no session never lands on a dead composer."
+      },
+      "runs": {
+        "title": "Runs that survive a dropped connection",
+        "desc": "Every turn is a server-side async run with its own event stream. Reconnect with the last event id, cancel a turn, or answer an ask-user form or a tool approval from the conversation or Inbox."
+      },
+      "plugins": {
+        "title": "Tools arrive as plugins",
+        "desc": "Script plugins, MCP servers and the account's own tools share one registry. Switched-off plugins are never offered to the model, and large toolsets load only when asked for."
+      }
+    },
+    "features": {
+      "badge": "Features",
+      "title": "A conversation surface and an account console",
+      "desc": "Built for long sessions on a desktop, with the same surfaces on a phone.",
+      "conversation": {
+        "title": "IM-style chat",
+        "desc": "Your messages sit in bubbles on the right and replies render as Markdown on the thread. Clock chips separate conversations in time and a waiting indicator holds the reply slot."
+      },
+      "models": {
+        "title": "Models and reasoning effort",
+        "desc": "Pick a model in the composer and set Low, Medium or High reasoning effort for the turn. An untouched pill leaves the choice to the provider."
+      },
+      "attachments": {
+        "title": "Images, drive files and long pastes",
+        "desc": "Picked images upload to Solar Drive in parallel and show their progress on the composer. Link a file already in your drive by id or search, and a long paste becomes an editable text attachment."
+      },
+      "viewer": {
+        "title": "Full-screen image viewer",
+        "desc": "Pinch, wheel or double-tap to zoom, drag to pan, swipe across the turn's pictures, or use Esc, the arrow keys, +/− and F from the keyboard."
+      },
+      "groups": {
+        "title": "Groups and pinned memories",
+        "desc": "File conversations into named groups and archive them when they are done. What the companion learns in a grouped thread is pinned and injected into later runs."
+      },
+      "context": {
+        "title": "Context and usage readouts",
+        "desc": "The composer shows the conversation's tokens, peak context against the model's window and what the last turn spent. Settings → Usage reads the metered billing ledger by action, endpoint, device, address and credential."
+      },
+      "knowledge": {
+        "title": "Knowledge bases",
+        "desc": "Index files from Solar Drive or a synced VitePress site, then search full text and embeddings together. Every hit cites its source and heading path."
+      },
+      "catalog": {
+        "title": "Agents, providers and BYOK",
+        "desc": "Create and edit your own agents, discover models from OpenAI-compatible providers, and manage context windows and keys under Settings → Catalog, Providers and Credentials."
+      },
+      "plugins": {
+        "title": "MCP and script plugins",
+        "desc": "Connect MCP servers over Streamable HTTP, paste a client's JSON config, or drop a manifest and main.js into the plugin folder. Each plugin carries its own switch and loads on demand."
+      },
+      "inbox": {
+        "title": "Inbox and devices",
+        "desc": "Unread notifications, ask-user forms and approval requests wait in the Inbox. Approve an agentd login code and pick a preferred node in Settings → Devices."
+      },
+      "search": {
+        "title": "Web search engine choice",
+        "desc": "Choose from the search engines the server offers, each priced per call. Restricting the agent to a free engine is one way to keep the cost down."
+      }
+    },
+    "download": {
+      "btn": "Download"
+    },
+    "help": {
+      "title": "Need help?",
+      "desc": "Found a bug or have an idea for a plugin? Open an issue in the repository and we will take a look."
+    }
+  },
   "solWatt": {
-    "tagline": "The Solar Network workspace client — threaded mail, kanban boards and a team cloud drive in one desktop-first app.",
+    "tagline": "The Solar Network workspace client — threaded mail, kanban boards and Markdown pages, and a team cloud drive in one desktop-first app.",
     "openSource": "Open source",
     "badgeWorkspace": "Workspace-native",
     "badgeDesktop": "Desktop-first",
@@ -1267,7 +1349,7 @@
     "about": {
       "badge": "About",
       "title": "Your whole workspace, in one window",
-      "desc": "SolWatt is the Solar Network client from Solsynth. Sign in with your Solar Network account, pick a workspace, and that workspace's services come together in a single shell: conversation-threaded mail, kanban boards that sync with GitHub issues, a team cloud drive with live quota, notifications and a realtime feed. It is desktop-first — a native window frame with rail navigation on Windows, Linux and macOS — with iOS and Android builds, English and Simplified Chinese, light and dark themes, eight accent colors and switchable app icons."
+      "desc": "SolWatt is the Solar Network client from Solsynth. Sign in with your Solar Network account, pick a workspace, and that workspace's services come together in a single shell: conversation-threaded mail, kanban boards that sync with GitHub issues, a team cloud drive with live quota, notifications and a realtime feed. It is desktop-first — a native window frame with rail navigation on Windows, Linux and macOS, and multi-window previews on desktop — with iOS and Android builds, English and Simplified Chinese, light and dark themes, eight accent presets plus a custom color picker, and switchable app icons."
     },
     "aboutCard": {
       "shell": {
@@ -1297,15 +1379,15 @@
       },
       "mail": {
         "title": "Threaded mail (ElecPostal)",
-        "desc": "One row per conversation with server-side counts, reply chaining, multi-select, star, move, trash and empty-trash."
+        "desc": "One row per conversation with server-side counts, reply chaining, multi-select across pages, star, move, trash and empty-trash."
       },
       "mailImport": {
         "title": "Import .eml and .mbox",
         "desc": "Client-side parsing in batches of 500, with attachments uploaded to the workspace drive as a background task."
       },
       "boards": {
-        "title": "Kanban boards (Ideask)",
-        "desc": "A lane per group with drag-and-drop cards, priorities, deadlines, tags, assignees, comments and cover images."
+        "title": "Boards & pages (Ideask)",
+        "desc": "A lane per group with drag-and-drop cards, priorities, deadlines, tags, assignees, comments and cover images, plus Markdown pages with a block editor."
       },
       "github": {
         "title": "GitHub issue sync",
@@ -1313,11 +1395,11 @@
       },
       "drive": {
         "title": "Workspace drive (DysonFS)",
-        "desc": "Indexed folders and unindexed assets, live quota, drag-and-drop uploads, rename, move and per-file permissions."
+        "desc": "Indexed folders and unindexed assets, live quota, drag-and-drop uploads, rename, move, file metadata and per-file access management."
       },
       "viewer": {
         "title": "A viewer that stays in the app",
-        "desc": "Image lightbox with EXIF, video and audio playback, and document previews without leaving the workspace."
+        "desc": "Image lightbox with EXIF, video and audio playback, and document previews — in place or in their own desktop window — without leaving the workspace."
       },
       "notifications": {
         "title": "Ring inbox",
@@ -1329,11 +1411,11 @@
       },
       "push": {
         "title": "Background push",
-        "desc": "Metoer subscriptions over FCM and APNs, so the workspace reaches you while the app is closed."
+        "desc": "Metoer subscriptions over FCM and APNs, with subscription management in settings, so the workspace reaches you while the app is closed."
       },
       "desktop": {
         "title": "Desktop-first shell",
-        "desc": "Native window frame, rail or drawer navigation, a background task overlay, light and dark themes, eight accents, English and Chinese."
+        "desc": "Native window frame, rail or drawer navigation, multi-window previews, a background task overlay, light and dark themes, eight accent presets plus a custom color, switchable app icons, English and Chinese."
       },
       "flywheel": {
         "title": "Flywheel app data",

@@ -1,6 +1,6 @@
 {
   "title": "SolWatt",
-  "description": "The Solar Network workspace client — threaded mail, kanban boards and a team cloud drive in one desktop-first app.",
+  "description": "The Solar Network workspace client — threaded mail, kanban boards and Markdown pages, and a team cloud drive in one desktop-first app.",
   "icon": "/images/sol-watt/icon.png",
   "background": "/images/sol-watt/main-visual.webp",
   "repo": "https://src.solsynth.dev/SoSYS/SolWatt",

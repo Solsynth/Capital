@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Snya brand background">
+  <title>Snya background</title>
+  <defs>
+    <linearGradient id="snya-canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F6F9" />
+      <stop offset="0.48" stop-color="#F7EEF2" />
+      <stop offset="1" stop-color="#FAD9E2" />
+    </linearGradient>
+    <radialGradient id="snya-bloom" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D6427A" stop-opacity="0.34" />
+      <stop offset="0.55" stop-color="#D6427A" stop-opacity="0.1" />
+      <stop offset="1" stop-color="#D6427A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="snya-mist" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="snya-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF86AE" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#D6427A" stop-opacity="0.15" />
+    </linearGradient>
+    <pattern id="snya-dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#7A1E42" opacity="0.07" />
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#snya-canvas)" />
+  <rect width="1600" height="1000" fill="url(#snya-dots)" />
+  <circle cx="1180" cy="420" r="460" fill="url(#snya-bloom)" />
+  <circle cx="260" cy="800" r="380" fill="url(#snya-bloom)" opacity="0.7" />
+  <circle cx="700" cy="200" r="320" fill="url(#snya-mist)" />
+
+  <!-- Soft dawn rings -->
+  <g fill="none" stroke="url(#snya-ring)">
+    <circle cx="1120" cy="520" r="220" stroke-width="2" opacity="0.55" />
+    <circle cx="1120" cy="520" r="330" stroke-width="1.5" opacity="0.38" />
+    <circle cx="1120" cy="520" r="450" stroke-width="1.5" opacity="0.24" />
+  </g>
+
+  <!-- Quiet blossom petals -->
+  <g fill="#D6427A">
+    <ellipse cx="480" cy="260" rx="78" ry="30" opacity="0.1" transform="rotate(-24 480 260)" />
+    <ellipse cx="540" cy="312" rx="58" ry="22" opacity="0.08" transform="rotate(18 540 312)" />
+    <ellipse cx="1320" cy="760" rx="92" ry="34" opacity="0.1" transform="rotate(30 1320 760)" />
+    <ellipse cx="1250" cy="710" rx="60" ry="24" opacity="0.07" transform="rotate(-14 1250 710)" />
+  </g>
+
+  <circle cx="1180" cy="420" r="10" fill="#D6427A" opacity="0.55" />
+  <circle cx="1320" cy="300" r="6" fill="#D6427A" opacity="0.35" />
+  <circle cx="920" cy="720" r="7" fill="#D6427A" opacity="0.3" />
+</svg>

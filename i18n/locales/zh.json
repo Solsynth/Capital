@@ -242,7 +242,7 @@
   "solarNetwork.download.release.viewOnGithub": "在 GitHub 查看源代码",
   "solarNetwork.about.badge": "关于",
   "solarNetwork.about.title": "关于 Solar Network",
-  "solarNetwork.about.desc": "Solian（又名 Solar Network）是一个跨平台社交网络，旨在为你提供自由表达与交流的宁静空间。支持 iOS、macOS、Android、Windows、Linux 与 Web，将可定制的主页仪表盘、实时通讯、兴趣社区与富文本创作体验融为一体。",
+  "solarNetwork.about.desc": "Solian（又名 Solar Network）是一个跨平台社交网络，旨在为你提供自由表达与交流的宁静空间。支持 iOS、macOS、Android、Windows、Linux 与 Web，将可定制的主页仪表盘、端到端加密通讯、兴趣社区与富文本创作体验融为一体。",
   "solarNetwork.features.badge": "功能",
   "solarNetwork.features.title": "功能",
   "solarNetwork.features.desc": "从可定制主页仪表盘、端到端加密通讯到兴趣社区，融于一体。",
@@ -298,8 +298,8 @@
   "solarNetwork.features.developerHub.desc": "API 文档、SDK、OAuth 应用注册、社区插件扩展与用量分析。",
   "solarNetwork.aboutCard.peaceful.title": "宁静和谐",
   "solarNetwork.aboutCard.peaceful.desc": "远离喧嚣的社交空间，安静地与志同道合的人分享生活，不必担心噪音与信息过载。",
-  "solarNetwork.aboutCard.developer.title": "开发者友好",
-  "solarNetwork.aboutCard.developer.desc": "原生语法高亮、代码片段分享，与你常用的开发工具无缝集成。分享代码从未如此简单。",
+  "solarNetwork.aboutCard.developer.title": "可扩展的设计",
+  "solarNetwork.aboutCard.developer.desc": "社区插件无需等待版本更新即可扩展 Solian，配套 API 与 SDK 也方便构建自己的客户端。",
   "solarNetwork.aboutCard.open.title": "开放生态",
   "solarNetwork.aboutCard.open.desc": "完整的 API 文档、透明的速率限制与风险控制。自建客户端或开发第三方应用，Solar Network 都是理想的起点。",
   "solarNetwork.journey.title": "开始你的旅程",
@@ -1073,7 +1073,7 @@
       },
       "terminal": {
         "title": "MaidTerm 与 tmux 控制模式",
-        "desc": "浏览器风格标签页、自由分屏、命令面板、OSC 52 剪贴板同步与自动挂载 tmux 会话 — 原生端由 MaidTerm（libghostty-vt）驱动，Web 端使用 xterm3。"
+        "desc": "浏览器风格标签页、自由分屏、命令面板、OSC 52 剪贴板同步、自动挂载 tmux 会话，并在重启后恢复工作区布局 — 原生端由 MaidTerm（libghostty-vt）驱动，Web 端使用 xterm3。"
       },
       "files": {
         "title": "SFTP 文件管理",
@@ -1129,11 +1129,11 @@
       },
       "agent": {
         "title": "AI Agent",
-        "desc": "与可执行服务器工具的 AI 助手对话（自带服务商或使用 Solar Network AI），支持 {'@'} 提及、文件/日志附件、可复用技能与执行前审批。"
+        "desc": "与可执行服务器工具的 AI 助手对话（自带服务商或使用 Solar Network AI），支持模型自动发现、推理强度调节、{'@'} 提及、文件/截图/日志附件、MCP 工具、可复用技能与执行前审批。"
       },
-      "github": {
-        "title": "GitHub",
-        "desc": "设备流授权登录，固定仓库，跟进工作流运行、Pull Request 与发布。"
+      "importExport": {
+        "title": "导入、导出与密钥",
+        "desc": "从 OpenSSH 配置等格式导入连接、导出连接配置，并在应用内生成 SSH 密钥或凭据。"
       },
       "mcp": {
         "title": "本地 MCP 服务器",
@@ -1141,7 +1141,7 @@
       },
       "settings": {
         "title": "克制的个性化与更新",
-        "desc": "主题与强调色、工作区背景图、中英双语、屏幕共享隐私模式，以及基于 Solsynth Express 的应用内更新。"
+        "desc": "系统/浅色/深色主题、强调色、工作区背景、English / 简体中文界面、屏幕共享隐私模式、What's New 更新日志与 Solsynth Express 更新。"
       }
     },
     "platforms": {
@@ -1191,8 +1191,8 @@
         "desc": "曲目信息、响应缓存、离线下载与播放历史全部保存在本机，断网也能流畅浏览与播放。"
       },
       "glacier": {
-        "title": "Liquid Glass 与卡片语言",
-        "desc": "悬浮的 Liquid Glass 底部导航胶囊与平滑展开的播放栏，搭配清晰易读的纯色卡片与专辑封面动态取色。"
+        "title": "卡片语言与动态取色",
+        "desc": "悬浮的底部导航胶囊与平滑展开的播放栏，搭配清晰易读的纯色卡片与专辑封面动态取色。"
       }
     },
     "features": {
@@ -1201,7 +1201,7 @@
       "desc": "一个播放器、一个本地曲库，以及在多个音源之间的无缝回退。",
       "providers": {
         "title": "五种音源，一个曲库",
-        "desc": "同时接入 OpenSubsonic、Jellyfin、Apple Music（MusicKit）、自托管网易云音乐服务以及本地音频。"
+        "desc": "同时接入 OpenSubsonic、Jellyfin、Apple Music（MusicKit，支持个人精选、电台与自建无限电台）、自托管网易云音乐服务以及本地音频。"
       },
       "catalog": {
         "title": "跨源曲目关联",
@@ -1221,7 +1221,7 @@
       },
       "dynamicColor": {
         "title": "封面动态取色",
-        "desc": "自动从当前播放歌曲的专辑封面提取主题色驱动全局配色，无封面时自动回归标志性的青色。"
+        "desc": "自动从当前播放歌曲的专辑封面提取主题色驱动全局配色，无封面时自动回退到应用的浅灰品牌色。"
       },
       "smartShuffle": {
         "title": "智能随机",
@@ -1229,7 +1229,7 @@
       },
       "dashboard": {
         "title": "可定制探索页",
-        "desc": "自由折叠或排序探索页栏目，并将喜欢的歌单置顶到主页。"
+        "desc": "自由折叠或排序探索页栏目，将喜欢的歌单置顶到主页，并把收藏内容置于曲库最前。"
       },
       "infinite": {
         "title": "无限播放",
@@ -1256,8 +1256,90 @@
       "desc": "发现了 Bug 或有功能建议？欢迎在代码仓库提交 Issue，我们会尽快查看。"
     }
   },
+  "snya": {
+    "tagline": "宁静的 Solar Network 伙伴 —— 与 Personality Core 智能体对话，拥有持久化运行、记忆、知识库与按需加载的插件。",
+    "badgeSolar": "Solar Network",
+    "badgeRuns": "持久化异步运行",
+    "badgeKnowledge": "知识库",
+    "sourceCta": "源码",
+    "about": {
+      "badge": "关于",
+      "title": "记得每一段对话的伙伴",
+      "desc": "Snya 是 Solsynth 出品的 Solar Network 伙伴应用，前身为 Persynth。使用 Solar Network 账号登录后，它会打开与 Personality Core 智能体的对话：回复以 Markdown 直接渲染在会话中，推理与工具轨迹默认折叠，会话可以分组，分组还会保存各自的固定记忆。同一套代码运行于 macOS、Windows、Linux、iOS、Android 与 Web。"
+    },
+    "aboutCard": {
+      "signIn": {
+        "title": "Solar Network 账号",
+        "desc": "原生端使用 PKCE 授权，Web 端使用设备码流程。登录入口始终挡在对话之前，未登录启动时不会落入无法发送消息的输入框。"
+      },
+      "runs": {
+        "title": "断线也能继续的运行",
+        "desc": "每一轮都是带独立事件流的服务端异步运行。可通过最后事件 ID 重连、取消当前轮次，或在对话与 Inbox 中回应 ask-user 表单或工具审批。"
+      },
+      "plugins": {
+        "title": "工具以插件形式接入",
+        "desc": "脚本插件、MCP 服务器与账号自带工具共用同一注册表。关闭的插件不会提供给模型，大型工具集只在模型按需请求时加载。"
+      }
+    },
+    "features": {
+      "badge": "功能",
+      "title": "对话界面与账号控制台",
+      "desc": "为桌面端长时间会话而设计，手机端提供同样的界面。",
+      "conversation": {
+        "title": "即时通讯式聊天",
+        "desc": "你的消息以气泡靠右显示，回复以 Markdown 直接渲染在会话中。时间胶囊分隔不同时段的对话，等待指示器占据回复位置。"
+      },
+      "models": {
+        "title": "模型与推理强度",
+        "desc": "在输入区选择模型，并为当前轮次设置低、中、高推理强度。不点亮任何档位则交由服务商决定。"
+      },
+      "attachments": {
+        "title": "图片、云盘文件与长文本",
+        "desc": "选中的图片会并行上传到 Solar Drive，并在输入区显示进度；可按 ID 关联或搜索云盘里已有的文件；超过长度的粘贴内容会变成可编辑的文本附件。"
+      },
+      "viewer": {
+        "title": "全屏图片查看器",
+        "desc": "支持双指、滚轮或双击缩放，放大后拖动平移，左右滑动切换同轮次图片，也可用 Esc、方向键、+/− 与 F 键操作。"
+      },
+      "groups": {
+        "title": "分组与固定记忆",
+        "desc": "把会话归入命名分组，完成后可归档。伙伴在分组会话中学到的内容会被固定，并注入之后的运行。"
+      },
+      "context": {
+        "title": "上下文与用量读数",
+        "desc": "输入区展示会话 Token 数、相对模型窗口的峰值上下文以及上一轮花费。设置 → 用量读取服务端计费账本，可按动作、端点、设备、地址与凭据筛选。"
+      },
+      "knowledge": {
+        "title": "知识库",
+        "desc": "索引 Solar Drive 中的文件或同步的 VitePress 站点，支持全文与向量混合检索，每条结果都会标注来源与标题路径。"
+      },
+      "catalog": {
+        "title": "智能体、服务商与自有密钥",
+        "desc": "在设置 → 目录、服务商与凭据中创建和编辑自己的智能体，从 OpenAI 兼容服务发现模型，并管理上下文窗口与 API 密钥。"
+      },
+      "plugins": {
+        "title": "MCP 与脚本插件",
+        "desc": "通过 Streamable HTTP 连接 MCP 服务器，粘贴其他客户端的 JSON 配置，或把 manifest 与 main.js 放进插件目录。每个插件都有独立开关并按需加载。"
+      },
+      "inbox": {
+        "title": "Inbox 与设备",
+        "desc": "未读通知、ask-user 表单与审批请求都在 Inbox 中等待。在设置 → 设备中批准 agentd 登录码并选择首选节点。"
+      },
+      "search": {
+        "title": "按需选择的网页搜索",
+        "desc": "从服务端提供的搜索引擎中选择，每次调用都有明确价格。把智能体限制在免费引擎上，是控制成本的一种直接办法。"
+      }
+    },
+    "download": {
+      "btn": "下载"
+    },
+    "help": {
+      "title": "需要帮助？",
+      "desc": "发现了 Bug，或有想分享的插件？欢迎在仓库里提交 Issue，我们会尽快查看。"
+    }
+  },
   "solWatt": {
-    "tagline": "Solar Network 工作区客户端 —— 会话式邮件、看板与团队云盘，集于一款桌面优先的应用。",
+    "tagline": "Solar Network 工作区客户端 —— 会话式邮件、看板与 Markdown 页面、以及团队云盘，集于一款桌面优先的应用。",
     "openSource": "开源",
     "badgeWorkspace": "工作区为中心",
     "badgeDesktop": "桌面优先",
@@ -1266,7 +1348,7 @@
     "about": {
       "badge": "关于",
       "title": "一个窗口，装下整个工作区",
-      "desc": "SolWatt 是 Solsynth 出品的 Solar Network 客户端。使用 Solar Network 账号登录并选择工作区后，该工作区的各项服务便汇聚于同一界面：会话式邮件、可与 GitHub Issue 同步的看板、带实时配额的团队云盘、通知以及实时信息流。它以桌面优先 —— 在 Windows、Linux 与 macOS 上提供原生窗口框架与侧栏导航 —— 同时支持 iOS 与 Android 构建；内置中英文，提供浅色与深色主题、八种强调色与可切换的应用图标。"
+      "desc": "SolWatt 是 Solsynth 出品的 Solar Network 客户端。使用 Solar Network 账号登录并选择工作区后，该工作区的各项服务便汇聚于同一界面：会话式邮件、可与 GitHub Issue 同步的看板、带实时配额的团队云盘、通知以及实时信息流。它以桌面优先 —— 在 Windows、Linux 与 macOS 上提供原生窗口框架与侧栏导航，桌面端还支持多窗口预览 —— 同时支持 iOS 与 Android 构建；内置中英文，提供浅色与深色主题、八种强调色预设加自定义取色器，以及可切换的应用图标。"
     },
     "aboutCard": {
       "shell": {
@@ -1296,15 +1378,15 @@
       },
       "mail": {
         "title": "会话式邮件（ElecPostal）",
-        "desc": "每个会话一行，数量由服务端统计；支持回复链接、多选、星标、移动、删除与清空回收站。"
+        "desc": "每个会话一行，数量由服务端统计；支持回复链接、跨页多选、星标、移动、删除与清空回收站。"
       },
       "mailImport": {
         "title": "导入 .eml 与 .mbox",
         "desc": "在客户端解析，每批最多 500 封，附件作为后台任务上传至工作区云盘。"
       },
       "boards": {
-        "title": "看板（Ideask）",
-        "desc": "每组一个泳道，卡片可拖拽，支持优先级、截止日期、标签、负责人、评论与封面图。"
+        "title": "看板与页面（Ideask）",
+        "desc": "每组一个泳道，卡片可拖拽，支持优先级、截止日期、标签、负责人、评论与封面图，另有带块编辑器的 Markdown 页面。"
       },
       "github": {
         "title": "GitHub Issue 同步",
@@ -1312,11 +1394,11 @@
       },
       "drive": {
         "title": "工作区云盘（DysonFS）",
-        "desc": "已索引文件夹与未索引资源、实时配额、拖拽上传、重命名、移动与逐文件权限。"
+        "desc": "已索引文件夹与未索引资源、实时配额、拖拽上传、重命名、移动、文件元数据与逐文件访问权限管理。"
       },
       "viewer": {
         "title": "不离开应用的查看器",
-        "desc": "图片灯箱带 EXIF，视频与音频可直接播放，文档预览无需跳出工作区。"
+        "desc": "图片灯箱带 EXIF，视频与音频可直接播放，文档可在原处或独立桌面窗口中预览，无需跳出工作区。"
       },
       "notifications": {
         "title": "Ring 收件箱",
@@ -1328,11 +1410,11 @@
       },
       "push": {
         "title": "后台推送",
-        "desc": "通过 Metoer 订阅 FCM 与 APNs，应用关闭时工作区仍能找到你。"
+        "desc": "通过 Metoer 订阅 FCM 与 APNs，并可在设置中管理订阅，应用关闭时工作区仍能找到你。"
       },
       "desktop": {
         "title": "桌面优先的外壳",
-        "desc": "原生窗口框架、侧栏或抽屉导航、后台任务浮层、浅色与深色主题、八种强调色、中英双语。"
+        "desc": "原生窗口框架、侧栏或抽屉导航、多窗口预览、后台任务浮层、浅色与深色主题、八种强调色预设加自定义取色、可切换的应用图标、中英双语。"
       },
       "flywheel": {
         "title": "Flywheel 应用数据",

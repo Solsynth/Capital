@@ -1,0 +1,23 @@
+{
+  "title": "Snya",
+  "description": "宁静的 Solar Network 伙伴 —— 与 Personality Core 智能体对话，拥有持久化运行、记忆、知识库与按需加载的插件。",
+  "icon": "/images/snya/icon.png",
+  "background": "/images/snya/main-visual.svg",
+  "repo": "https://github.com/Solsynth/Persynth",
+  "distributionProductId": "33146be2-dca9-40d8-85de-d83aa277cc04",
+  "version": "1.0.0",
+  "releasedDate": "2026-12-27",
+  "hasPage": true,
+  "tags": [
+    "Solar Network",
+    "AI",
+    "伙伴",
+    "智能体",
+    "MCP",
+    "桌面",
+    "移动端",
+    "Web"
+  ],
+  "series": "Solar Network",
+  "color": "#D6427A"
+}

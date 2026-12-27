@@ -1,0 +1,23 @@
+{
+  "title": "Snya",
+  "description": "A calm Solar Network companion — chat with Personality Core agents through durable runs, memories, knowledge bases and plugins that load on demand.",
+  "icon": "/images/snya/icon.png",
+  "background": "/images/snya/main-visual.svg",
+  "repo": "https://github.com/Solsynth/Persynth",
+  "distributionProductId": "33146be2-dca9-40d8-85de-d83aa277cc04",
+  "version": "1.0.0",
+  "releasedDate": "2026-12-27",
+  "hasPage": true,
+  "tags": [
+    "Solar Network",
+    "AI",
+    "Companion",
+    "Agent",
+    "MCP",
+    "Desktop",
+    "Mobile",
+    "Web"
+  ],
+  "series": "Solar Network",
+  "color": "#D6427A"
+}
