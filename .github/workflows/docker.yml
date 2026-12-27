@@ -54,7 +54,7 @@ jobs:
   #   - variable MAIDCAFE_DAEMON_ID: MaidCafe daemon (host) id
   # The daemon's "deploy-capital" action receives {"image": "<tag>"} on stdin; adjust
   # the field to match the daemon script's {{ NAME }} template variables.
-  # Pin `uses: Solsynth/MaidFlow@...` to a full commit SHA once v1.1.0 is pushed.
+  # Uses MaidFlow v2; pin to a full commit SHA if stricter supply-chain control is needed.
   deploy:
     needs: build
     if: github.ref == 'refs/heads/master'
@@ -67,7 +67,7 @@ jobs:
 
       - name: Trigger deploy on the managed host
         id: maidflow
-        uses: Solsynth/MaidFlow@v1
+        uses: Solsynth/MaidFlow@v2
         with:
           daemon_id: ${{ vars.MAIDCAFE_DAEMON_ID }}
           action: deploy-capital
